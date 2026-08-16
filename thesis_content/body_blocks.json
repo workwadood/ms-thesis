@@ -1,0 +1,2122 @@
+{
+  "blocks": [
+    {
+      "page": 1,
+      "y": 72.7996597290039,
+      "x": 286.010009765625,
+      "w": 63.52996826171875,
+      "kind": "heading",
+      "text": "Abstract"
+    },
+    {
+      "page": 1,
+      "y": 103.68800354003906,
+      "x": 108.0199966430664,
+      "w": 418.2119369506836,
+      "kind": "body",
+      "text": "This study investigated expired captopril's effectiveness as a corrosion inhibitor for mild steel in carbonated 1 M HCl. An electrochemical analysis (EIS, PDP, and OCP) revealed captopril to be a mixed-type inhibitor, with an inhibition efficiency of 85.01% at 1.38 mM. The adsorption behavior followed the Langmuir isotherm, while SEMEDS analysis supported the formation of a protective film on the metal surface. Additionally, DFT calculations indicated favorable interactions with metal surfaces. The inhibitor's effectiveness decreased with increasing temperature but generally increased with increasing concentration. It was found that expired captopril provided effective corrosion protection and was an economically and environmentally sustainable reuse approach for pharmaceutical waste.",
+      "page_end": 1
+    },
+    {
+      "page": 1,
+      "y": 320.6780090332031,
+      "x": 108.0199966430664,
+      "w": 301.6100082397461,
+      "kind": "keywords",
+      "text": "Keywords: Carbonated HCl, the expired captopril, mild steel."
+    },
+    {
+      "page": 1,
+      "y": 805.0799560546875,
+      "x": 108.0199966430664,
+      "w": 211.46501922607422,
+      "kind": "body",
+      "text": "i"
+    },
+    {
+      "page": 2,
+      "y": 72.67960357666016,
+      "x": 270.6499938964844,
+      "w": 94.25,
+      "kind": "chapter",
+      "text": "CHAPTER 1"
+    },
+    {
+      "page": 2,
+      "y": 110.23966217041016,
+      "x": 251.69000244140625,
+      "w": 132.04998779296875,
+      "kind": "chapter_title",
+      "text": "INTRODUCTION"
+    },
+    {
+      "page": 2,
+      "y": 147.830322265625,
+      "x": 111.73999786376953,
+      "w": 140.0999984741211,
+      "kind": "heading",
+      "text": "1.1 Problem Statement"
+    },
+    {
+      "page": 2,
+      "y": 179.8880157470703,
+      "x": 111.73999786376953,
+      "w": 414.6659469604492,
+      "kind": "body",
+      "text": "The thesis, entitled \"Repurposing expired captopril for sustainable corrosion inhibition in carbonated acidic medium\" reveals the challenge of metal mild steel (low carbon steel) corrosion in CO₂-saturated acidic medium using expired captopril. Mild steel (MS), usually used in essential infrastructure like pipelines, bridges, buildings, and storage tanks, corrodes rapidly in CO₂-saturated acidic surroundings due to the development of carbonic acid (H₂CO₃) from the dissolved CO₂. The addition of hydrochloric acid, which is common in industrial procedures, increases the process of degradation, leading to significant structural and economic costs associated with global corrosion costs exceeding US $2.5 trillion annually. Though phosphate, chromate, and nitrate inorganic corrosion inhibitors are effective, their detrimental impacts on the environment have necessitated research into new options that are more environmentally friendly. One such option is the utilization of expired medicines that have proved their efficiency as inhibitors in a carbonated HCl solution. Nevertheless, the inhibitors' performance in such environments, which are characterized by complicated phenomena such as FeCO3 scale formation and carbonic acid effect, is yet to be studied. This is essential in the development of efficient inhibitors.",
+      "page_end": 2
+    },
+    {
+      "page": 2,
+      "y": 519.1603393554688,
+      "x": 111.73999786376953,
+      "w": 176.18999481201172,
+      "kind": "heading",
+      "text": "1.2 Introduction of the Study"
+    },
+    {
+      "page": 2,
+      "y": 555.3280029296875,
+      "x": 108.0199966430664,
+      "w": 418.29598236083984,
+      "kind": "body",
+      "text": "The corrosion process proceeds when metals degrade by reacting with their surrounding environment for the formation of stable compounds such as oxides, phosphides, sulfides, nitrides, and chlorides, which affects both physical and chemical properties of metals (Shetty et al., 2025). It also reduces the conducting abilities of metals. Corrosion occurs naturally because metals undergo oxidation to reach their thermodynamically stable lower energy states. Corrosion can be considered the reverse of metallurgy process, as metals naturally revert to their original more stable oxidized forms The interaction of materials, especially metals, with its surrounding environment often activates the deteriorative process that degrades the structure of metal and also leads to the decline in the properties of metals. The susceptibility of metal to hostile environments significantly compromises structural reliability, increases maintenance frequency and shortens life span. In acidic environment corrosion process quickens due to the breakdown to naturally formed passive layers. This leads to terrible and localized failures. (Groysman et al., 2009). It may occur due to physical, chemical, or combined physiochemical actions on metal surface. These chemical reactions generate corroded products such as pits, cracks or rust whereas physical reactions lead to erosion, causes material loss. In combination, these reactions contribute to a reduction in the resilience and integrity of metal and its alloys, used in industrial systems, which can lead to component failures and degradation of the environment (McCafferty et al., 2010).",
+      "page_end": 3
+    },
+    {
+      "page": 3,
+      "y": 332.9179992675781,
+      "x": 108.0199966430664,
+      "w": 418.48397064208984,
+      "kind": "body",
+      "text": "According to the discoveries of national association of corrosion engineers (NACE), the worldwide cost of corrosion surpasses 2.5 trillion US dollars per annum (Prasad et al., 2020). This figure comprehends both direct and indirect economic burdens. The direct cost involves the physical maintenance, restoration and replacement of corroded structures whereas indirect cost includes loss of productivity, lessened operational efficiency, public safety concerns and environmental hazards (Koch et al., 2017). Corrosion induced failures in infrastructure, particularly in bridges, buildings, industrial plants, transporting mediums (aircrafts, vehicles etc.) can lead to devastating accidents and even human casualties. On a global scale corrosion utilizes nearly 3 to 4% of the total gross domestic product (GDP) in developed countries, underlining the need intended for sustainable, advanced and reliable methods for corrosion mitigation (Koch Corrosion of metals cause significant damage across a wide range of industrial sectors, including infrastructures, bridges, buildings, utilities, household items, hospital machinery and transportation systems. Corrosion lessens the life expectancy of metal structures and also weakens the strength of machinery items. It also increases the cost for maintenance and replacement. It effects outspread faraway economic impact, as it also postures significant safety dangers and environmental challenges in almost every field of living creatures (Vaszilcsin et al., 2023).",
+      "page_end": 3
+    },
+    {
+      "page": 4,
+      "y": 72.48799133300781,
+      "x": 108.0199966430664,
+      "w": 418.1279525756836,
+      "kind": "body",
+      "text": "Industrialization has accelerated at an unprecedented pace across all sectors in recent decades. Metal plays a vital role in infrastructure, from bridges to aircraft, it forms the backbone of modern society. Consequently, this widespread use of metal has led to accelerate corrosion related problems. Corrosion causes severe losses to both economy and public safety, so it remains stand a central and widely recognized topic for researchers in engineering and material science (Ben-Yosef et al., 2018).",
+      "page_end": 4
+    },
+    {
+      "page": 4,
+      "y": 450.07562255859375,
+      "x": 120.73999786376953,
+      "w": 391.9939498901367,
+      "kind": "caption",
+      "text": "Figure 1.1: Schematic representation of the lifecycle of Iron extraction, alloying and rusting"
+    },
+    {
+      "page": 4,
+      "y": 496.6180114746094,
+      "x": 108.0199966430664,
+      "w": 418.40401458740234,
+      "kind": "body",
+      "text": "The consequences of corrosion extend beyond economics, as it also influences both the environment and society. Pollutants produced by the process of corrosion degrades water, soil and land quality, while the early deterioration of metallic structures increases energy expenditure and carbon emissions (Koch et al., 2017). Industrialization has accelerated at an unprecedented pace across all sectors in recent decades. Metal plays a vital role in infrastructure, from bridges to aircraft, it forms the backbone of modern society. Consequently, this widespread use of metal has led to accelerate corrosion related problems. Corrosion causes severe losses to both economy and public safety, so it remains stand a central and widely recognized topic for researchers in engineering and material science (Ben-Yosef et al., 2018). The gradual weakening of metals owing to chemical and electrochemical processes in the surrounding medium, these processes usually involve oxygen, moisture, acids, and salts. Under aqueous conditions, metal undergoes electrochemical reactions where anodic regions dissolve while cathodic reactions utilize electrons, producing the corrosion products like chlorides, oxides, phosphates, or salts. The kinetics of corrosion is governed by multiple interacting parameters such as the nature of the metal and its alloy, environmental conditions (such as availability of oxygen, pH, salinity, and the presence of contaminants), microbial activity, temperature, water conditions, and exposure time. These environmental conditions promote different type of deterioration mechanisms, such as the crevice corrosion, the uniform corrosion, the galvanic corrosion, and the pitting corrosion, especially in the presence of dissimilar metals that are electrically connected. The corrosion mechanisms are substantially influenced by constrained oxygen diffusion, sediment features, and microbial behavior under submerged solutions. Comprehending these environmental features is important for expecting reliable metal deterioration, controlling corrosion proficiently, and designing more sustainable inhibition methods. (Giannoulaki et al., 2025).",
+      "page_end": 5
+    },
+    {
+      "page": 5,
+      "y": 374.3179931640625,
+      "x": 108.0199966430664,
+      "w": 418.39400482177734,
+      "kind": "body",
+      "text": "Metal objects in soil degrade because of the advanced electrochemical reactions between the metal surface and its surrounding conditions. The factors such as redox reactions, amount of moisture, pH of soil, salinity, composition of mineral, microbial process, and the depth of burial jointly influence the harshness of corrosion accumulations formed on metal surface. This process may result in bringing uniform metal degradation, the pitting corrosion, chloride-induced dissociation (particularly in copper alloys) and the formation of phosphate, oxide and salt films. (Selwyn et al., The weakening of archaeological metallic objects is a long-term process triggered by interactions between the metal surface and its alloying compounds, and the surrounding circumstances. These progressions result in the creation of layered corrosion scales consisted of oxides, chlorides, phosphates, carbonates, and sulphates. The environmental features such as amount of moisture, availability of oxygen, pH of soil, salinity, microbial behavior, and temperature sturdily affect corrosion performance, leading to the formation of both durable and unbalanced phases that stay to transform after quarry. It is common for earliest metals to exhibit diverse microstructures, which can cause localized corrosion process such as selective dissolution, pitting, and phasedependent degradation. As corrosion films develop over times, inner films may offer fractional protection while outer films remain reactive. Some corrosion products are indistinguishable from intentional surface treatments, making interpretation and conservation more difficult. As a result, the corrosion of heritage metals requires nondestructive, multi-technique analysis across various length scales, as well as careful consideration of the environment's history, since corrosion mechanisms in ancient materials combine features of modern corrosion science with unique challenges related to long exposure times, material heterogeneity, and preservation requirements (Dillmann et al., 2010).",
+      "page_end": 6
+    },
+    {
+      "page": 6,
+      "y": 250.1179962158203,
+      "x": 108.0199966430664,
+      "w": 418.18795013427734,
+      "kind": "body",
+      "text": "Electrochemical corrosion happens when metals are exposed to saltwater and the seabed, where chloride-rich saltwater, dissolved oxygen, moisture, and electrolytic conditions accelerate metal oxidation and corrosion cells, especially steel and its alloys. Corrosion causes localized and general material loss; corrosion severity depends on electrochemical kinetics, thermodynamics, environmental chemistry, and structural geometry, resulting in phenomena such as uniform corrosion, pitting, and crevice attack on offshore structures, pipelines, ships, and submerged equipment. Because seawater is highly conductive and aggressive, cathodic protection systems are widely used to control corrosion by making the metal structure behave as a cathode either through sacrificial like galvanic anodes that preferentially corrode or impressed current systems that supply protective electrons, and these systems must be carefully designed, monitored, and managed in conjunction with coatings and material selection in order to effectively slow corrosion and extend asset life (Googan et al., 2022). The corrosion of oil coated or painted copper surfaces happens when moisture and moveable ions enter flaws in the linseed oil paint film and reach the metal copper substrate, forming a thin electrolyte film at the metal paint border that enables electrochemical mechanisms; these processes produce both anodic and cathodic functional sites that initiate the oxidation of copper and the development of corrosion compounds, dislocate adhesive bonds at the boundary, and lead to sweltering, detachment, and loss of paint bond, with the harshness impacted by environmental humidity, amount of ions (chlorides and sulphates), oxygen levels, temperature, paint absorbency, surface preparation, and copper microstructure. The presence of water at the edge indorses hydrolysis of the oil coating, swelling, and electrochemical corrosion cells, where oxygen lessening, raises localized pH, weakens paint attachment, and raises continuous diffusion of aggressive species, whereas corrosion products swell and involuntarily block the paint off the surface, often ensuing in localized pits, flaking, and extensive crevices of the coating. (Pavlopoulou et al., 2006).",
+      "page_end": 7
+    },
+    {
+      "page": 7,
+      "y": 146.64796447753906,
+      "x": 108.0199966430664,
+      "w": 418.1760482788086,
+      "kind": "body",
+      "text": "The silver alloys experience corrosion mainly through reactions  on the surface with environmental factors, especially moisture, compounds of sulfur, chlorides, and availability of oxygen, resulting in the formation of tarnishing and corrosion related products such as sulfides, chlorides, oxides, and sulfate of silver, species that blacken and modify the surface of metal; the corrosion behavior is mainly influenced by the composition and microstructure of alloy, contact to atmospheric contaminants (i.e. hydrogen sulfide, carbon dioxide, sulfur dioxide), comparative humidity, and surface conditions, with copper phases in alloys frequently dissolving favorably and encouraging confined corrosion and embrittlement at grain borders, while mechanical strains and manufacturing antiquity can aggravate deterioration. With the passage of time, corrosion films can become thick and composite, occasionally defensive deeper metal but repeatedly encouraging ion transport and continuing reactions, which obscures preservation and requires careful protection strategies to lessen further corrosion and irretrievable metal loss (Costa et al., 2001). A process of corrosion is not a single process, rather it occurs as a result of various mechanisms based on the material characteristics, environmental conditions, chemical and electrochemical parameters (Berry et al., 1961). Each type of corrosion operates through distinctive mechanisms, effects and challenges to mitigation. The most frequently recognized and studied type of corrosion deterioration includes the uniform corrosion, the galvanic corrosion, the crevice corrosion, the pitting corrosion, the intergranular corrosion (IGC), and the stress corrosion cracking (SCC) (Yadla et al.,",
+      "page_end": 7
+    },
+    {
+      "page": 7,
+      "y": 626.0079956054688,
+      "x": 108.0199966430664,
+      "w": 125.06999969482422,
+      "kind": "subhead",
+      "text": "The Uniform Corrosion"
+    },
+    {
+      "page": 7,
+      "y": 658.7679443359375,
+      "x": 108.0199966430664,
+      "w": 418.4599838256836,
+      "kind": "body",
+      "text": "One of the most communal and frequent type of corrosion is the uniform corrosion. It occurs evenly across a metal surface and causes a gradual loss of metal thickness without localized attack. It is relatively easily identified and can be efficiently regulated through cathodic shielding, protective coatings and by using inhibitors. Rusting of iron or steel surfaces, corrosion of copper alloys in marine environments and zinc weathering are common examples of it. Despite being less aggressive than localized corrosion, its widespread impacts in storage tanks, fluids pipelines and industrial equipment’s contribute to huge global maintenance costs (Yadla et al., 2012).",
+      "page_end": 8
+    },
+    {
+      "page": 8,
+      "y": 146.64796447753906,
+      "x": 108.0199966430664,
+      "w": 127.1100082397461,
+      "kind": "subhead",
+      "text": "The Galvanic Corrosion"
+    },
+    {
+      "page": 8,
+      "y": 179.28797912597656,
+      "x": 108.0199966430664,
+      "w": 418.51998138427734,
+      "kind": "body",
+      "text": "A kind of corrosion that happens when two different conductive metallic elements are connected electrically in the presence of an electrolyte or in a corrosive medium. Galvanic corrosion occurrence requires three conditions; a) two different metals b) an electrical connection c) a conductive electrolyte (Berry et al., 1961).",
+      "page_end": 8
+    },
+    {
+      "page": 8,
+      "y": 274.1180114746094,
+      "x": 108.0199966430664,
+      "w": 115.3499984741211,
+      "kind": "subhead",
+      "text": "The Pitting corrosion"
+    },
+    {
+      "page": 8,
+      "y": 306.8780212402344,
+      "x": 108.0199966430664,
+      "w": 418.49605560302734,
+      "kind": "body",
+      "text": "A sort of corrosion that leads to the creation of tiny holes, cavities or pits on the surface of a metal. It is considered more severe and destructive than uniform corrosion because it is highly localized and causes structure failure internally due to which it is hard to find, forecast and regulate. The pits may be open or sealed beneath a corrosion layer (Kelly et al., 2002).",
+      "page_end": 8
+    },
+    {
+      "page": 8,
+      "y": 422.3380126953125,
+      "x": 108.0199966430664,
+      "w": 117.0300064086914,
+      "kind": "subhead",
+      "text": "The Crevice corrosion"
+    },
+    {
+      "page": 8,
+      "y": 455.0979919433594,
+      "x": 108.0199966430664,
+      "w": 418.25997161865234,
+      "kind": "body",
+      "text": "The localized form of attack that takes place in narrow spaces, trapped by an electrolyte solution, due to which oxygen access is restricted. The oxygen depleted region becomes anodic relative to its surroundings, leading to severe localized attack. This type of corrosion typically detected in flangers, bolted joints, washers and rolled tube ends (Berry et al., 1961) The Intergranular corrosion (IGC) IGC is a restricted corrosion that takes place at the grain boarders of metals which becomes anodic relative to its interior. It selectively attacks the region between grains, leading to a significant loss of mechanical strength, ductility, and toughness of metal. It commonly happens in stainless steel and aluminum alloys when exposed to high temperatures or corrosive mediums (Raja et al., 2001).",
+      "page_end": 8
+    },
+    {
+      "page": 9,
+      "y": 72.48799133300781,
+      "x": 108.0199966430664,
+      "w": 194.0899887084961,
+      "kind": "body",
+      "text": "The Stress corrosion cracking (SCC) SCC is a kind of corrosion that results from the collective action of stretchable stress with a specific acidic medium. In this process, fine and small cracks forms and propagates gradually until the structure failure occur. This poses serious and severe safety concerns, mainly in load bearing components (Berry et al., 1961). Corrosion behavior poses a substantial danger to the mechanical integrity of materials, acting through processes such as galvanic corrosion, SCC, IGC and pitting corrosion. The alloys of steel and aluminum are highly vulnerable to such damage, especially in moist or chloride contaminated conditions or also when protective coatings deteriorate. It remains undetected often, as seen in pillowing phenomenon. Actual world failures such as 1989 MiG-23, 1988 Aloha Airlines Boeing. and Zenair CH-601HD illustrate its severe applications (Czaban et al., 2018). To ensure long term dependability, it requires durable protective films, robust design, detailed inspection and timely maintenance (Roberge et al., 2000). Corrosion is necessarily an electrochemical phenomenon involving coordinated with both anodic and cathodic processes taking place on the surface of metal. The oxidation reactions involve metal degradation. The reduction reactions characteristically involve loss of oxygen or release of hydrogen depending on environmental conditions. The three-dimensional separation of these processes give rise to confined corrosion locations which can enhance material degradation. The corrosion performance varies significantly across different industrial surroundings. The factors like; temperature, diffused oxygen, pH, salinity and other parameters take part in corrosion pointedly. The mechanism of corrosion boosts up meaningfully in corrosive media. In CO2 rich conditions, metal such as plain carbon steel or mild steel undergoes corrosion as dissolved CO₂ generates carbonic acid when counters with water, which further breakdowns into bicarbonate ions and hydrogen (George et al., 2003). This mechanism initiates the electrochemical responses of hydrogen gas evolution and iron oxidation, often convoyed by FeCO₃ layer formation that offers limited surface shield. The layer’s integrity is influenced by factors such as salinity, temperature, pressure, and fluid composition, while chlorides, oxides and turbulence dictate whether the process of corrosion is restricted by reaction kinetics or diffusion (Zwart et al., 2001).",
+      "page_end": 9
+    },
+    {
+      "page": 10,
+      "y": 70.68800354003906,
+      "x": 215.2100067138672,
+      "w": 204.13999938964844,
+      "kind": "caption",
+      "text": "Table 1.1: Classification of corrosion inhibitors"
+    },
+    {
+      "page": 10,
+      "y": 147.9679718017578,
+      "x": 122.30000305175781,
+      "w": 182.9939727783203,
+      "kind": "body",
+      "text": "1 Cathodic Restrain 2 Anodic Enhances 4 Green inhibitor Adsorb on metal Among multiple steel categories, mild steel is preferred for its broad usability in wide range of industrial applications including automotive production, pipeline systems and chemical industries, and affordability. Despite these advantages, it is highly vulnerable to corrosion in low pH media, particularly in medium related to metal acid pickling, cleaning and oil drilling operations. Consequently, steel and it types are highly prone to corrosion in such corrosive conditions (Chigondo et al., 2016). Steel and types of steel such as mild steel and low carbon steel are the most broadly used metals for outdoor constructions such as in towers, bridges, buildings and industrial machines. However, since a considerable proportion is used in exposed and contaminated environments, it experiences more aggressive corrosion than in rural uncontaminated areas (de la Fuente et al., 2011). Plain carbon steel which is also known as mild steel and low carbon steel, is one of the most widespread kinds of steel due to its availability, low-cost and suitability for a wide variety of applications, like vehicles components, oil and gas pipelines, and chemical engineering. Nevertheless, its ability to resist corrosion is very limited, especially in low pH environments. Acidic or low pH environments are often used in industrial procedures such as for cleaning, scrubbing, pickling, and boring in the oil and gas industry. Consequently, iron and steel surfaces are very susceptible to corrosion (Vaszilcsin et al., 2023).",
+      "page_end": 11
+    },
+    {
+      "page": 11,
+      "y": 188.04798889160156,
+      "x": 108.0199966430664,
+      "w": 418.1159896850586,
+      "kind": "body",
+      "text": "It is a persistent challenge for nations to resist corrosion as it is a natural process. According to ancient records, ancient civilizations such as the Egyptians and Romans documented the weakening of metals and struggled primitive defensive measures such as coating metals with paints, oils or by using alloys (EL-MELIGI et al., 2024). Corrosion mitigating techniques directly associated with the public safety, energy reliability and sustainable development in vital sectors such as defense, transportation and healthcare. Advanced facilities like aerospace vehicles, offshore oil rigs, nuclear power plants require robust corrosion protection methods to ensure safety and avoid catastrophic incidents (Prošek et al., 2025). The corrosion inhibitor plays a vital role in passivating metallic objects from rusting or corrosion by forming adsorbed layers that separate the metal surface from aggressive conditions. Organic conventional inhibitors consisting functional sites such as phosphorus, oxygen, and nitrogen exhibit strong adsorption ability, forming protective films through pi-bond interactions or electron donation. Traditional inorganic corrosion inhibitors such as sulphates, molybdates, chromates, and phosphates, function majorly by creating passive oxide layer or precipitates that mitigate metal dissolving (Raja et Recent focus has shifted towards eco-friendly and bio-degradable inhibitors sourced from natural origins, offering analogous efficiency with minimal environmental impact. Developments in quanta chemical simulation and surface analysis methods have increased understanding of metal-inhibitor interactions, allowing the plan of more efficient, cost-effective and eco-friendly corrosion control inhibitors (Mishra et al., Corrosion inhibitor types for protecting metals are broadly classified into inorganic and organic classes, each process through different ways such as by forming protective films or by an adsorption of heteroatom or electron donation (Serdaroğlu et al., 2021).",
+      "page_end": 11
+    },
+    {
+      "page": 12,
+      "y": 72.48799133300781,
+      "x": 108.0199966430664,
+      "w": 418.1878890991211,
+      "kind": "body",
+      "text": "Organic inhibitors lean on functional sites containing phosphate, nitrogen, sulphur or oxygen, and usually follows Langmuir adhesion isotherm to establish a protective film on metals surface. Inorganic corrosion inhibitor generally works by depositing insoluble molecules or enhancing oxide layer growth, although many faces toxicity and environmental challenges. The recent prospective has moved towards nano-structured particles that combine organic durability with inorganic sensors to deliver competent and sustainable corrosion control (Fouda et al., 2000). The metallic materials whose corrosion resistance ability is highly influenced by its composition are called high-entropy alloys (HEAs). Some elements line molybdenum and chromium enhance protection from corrosion, whereas copper and aluminum reduce it (Wang et al., 2025). These high entropy alloys may outperform stainless steels, insufficient research, economic constraints and mechanical inconsistencies pointing to the need for enhanced corrosive-resistant techniques and innovative designs (Shi et al., Corrosion happens when the surface of metal is exposed to acidic, basic, or saline environments, causes substantial industrial complications. Using corrosion inhibitors, is an effective way to slow down the process of deterioration and increase the life expectation of metals. Green anti-corrosion agents are considered very important in reducing the rate of corrosion because traditional inorganic inhibitors, although effective, but pose environmental hazards. This has increased the interest in synthesis of organic, non-toxic, ecofriendly and cost-effective alternatives (Njoku et al., 2023). A widely used mineral acid, Hydrochloric acid. plays an important role in various industrial procedures, serving not only as a catalyst but also in the heat exchangers for removing scale through descaling, pickling and chemical refining processes. Despite its importance, HCl corrosive harshness depends on the parameters like temperature, acid concentration and oxidizing impurities (Mishra et al., 2017). HCl acid is a major cause for encouraging high temperature weakening in steel or kind of steels, especially when present in vapors form within combustion or industrial processes. At high temperature operations such as biomass furnaces and waste incineration, it reacts with metallic surfaces to produce volatile chlorides, which destroy the protective oxide scales and accelerate degradation process. At temperature almost near to 400°C, thin oxide films can mitigate attack to some extent, but when temperature rises to about 700°C. this protective action fails, leading to rapid metal loss and internal damage. The corrosive impact of HCl further worsens under repeated heating and cooling promote flaking, cracking of oxide coatings. Overall, the exposure of HCl in industrial processes reduces the durability of stainless steels and increases repair cost, increases failure costs, and also increases in operational hazards of critical apparatus such as heat exchangers, tanks and industrial reactors (Viklund et al., 2011).",
+      "page_end": 13
+    },
+    {
+      "page": 13,
+      "y": 229.4779815673828,
+      "x": 108.0199966430664,
+      "w": 418.13997650146484,
+      "kind": "body",
+      "text": "Inorganic corrosion inhibitors act by forming films or lessening cathodic and anodic reactions on metals exterior. These inhibitors are extensively used in gas and oil pipelines, automotive, power generation, aerospace and marine sectors (Al-Amier et al., 2023). Although innovations like nanotechnology, computational design, composite formulations have enhanced performance to some degree, yet these inhibitors remains toxic, unsafe, expensive, unstable in aggressive conditions , creating demand for greener, durable and more economical alternatives (Chauhan et al., 2021). The accretion and disposal of unemployed and expired medicines in native households represent a rising public wellbeing and environmental concern, as many entities retain medications for future usage or emergency drives without understanding safe discarding methods. These disposals not only rise the risk of unintentional ingestion or misappropriation but also leads to environmental pollution, as active pharmaceutical constituents can enter into the soil and water systems, presenting dangers to ecosystems and social health. Therefore, improving public instruction on appropriate medicine disposal and launching accessible, efficient collection and return processes are critical to lowering the adverse impressions related with domestic pharmaceutical leftover (Valuvunina et al., 2026). According to the investigations of pharmaceuticals, several medicinal drugs can serve as green anti-corrosion agents because of their low toxicity, economic feasibility and molecular structures rich in aromaticity, delocalized pi-electrons, and polar functional sites such as OH, Cl, NH₂ and CN (Quraishi et al., 2010). According to the discoveries of food and drug administration (FDA), around 90% of drug remains stable chemically even after expiration (Vaszilcsin et al., 2023), which allowing them to serve as efficient corrosion inhibitors. By reusing these expired pharmaceuticals, it will not only cut waste disposal cost but also mitigate environmental pollution while providing safer, eco-friendly green alternatives to traditional and conventional inorganic inhibitors. Analytical studies of their inhibition mechanism confirms both environmental compatibility and economic efficiency (Deyab et al., 2007). FDA findings also revealed, around 85% of pharmaceutical waste is nonhazardous and recyclable and only 15% is hazardous  (Fund et al., 2024).",
+      "page_end": 14
+    },
+    {
+      "page": 14,
+      "y": 208.68800354003906,
+      "x": 108.0199966430664,
+      "w": 418.23604583740234,
+      "kind": "body",
+      "text": "Each year, approximately 8.4 million tons of expired drugs are produced worldwide, posing a noteworthy disposal challenge but also presenting a novel resource for corrosion inhibition research (WHO, 2023). Despite being unsuitable for human consumption because of degradation from microbial decay, heat and light instability and humidity, they still retain active chemical components. By repurposing these expired drugs, will support circular economy and sustainable waste management. This innovative reuse not only mitigate pollution from environment but also address economic concerns (Vaszilcsin et al., 2023). Pharmaceutical waste from unused, expired, and toxic medicines poses considerable health and environmental dangers, extending to antibiotic resistance and marine toxicity. Burning, chemical disposal, or drug recovery programs are all efficient methods of separating, collecting, and discarding drugs. As a result of insufficient regulations, a poor framework, and limited public consciousness, better policies, crosssectoral cooperation, and society education are required to mitigate pharmaceutical waste and protect public well-being (Kadam et al., 2016). Anti-hypertensive medications can be effective green inhibitors due to their nontoxicity, affordability, and structural features like delocalized π-electron systems, aromatic rings, and functional polar groups (-OH, -Cl, -CN, -NH₂) that prevent corrosion (Ikeuba et al., 2022). The withdrawal of approved antihypertensive prescriptions within one year was determined by a wide range of medical, treatment related, and demographic features in a large unit study of new operators of antihypertensive medicines drawn from an Italian healthcare record. An investigation of 493 623 patients exposed that the probability of terminating therapy varied remarkably with the class of preliminary anti-hypertensive drug, with diuretic drug monotherapy linked with a higher danger of discontinuation, and was lesser among men and elder patients, as well as those alongside treated for diabetes or who had a past of cardiovascular or renal disease. The possibility of discontinuing antihypertensive drug increased when concomitant treatment with antidepressant drug and hospitalization for pulmonary, neoplastic, rheumatic, or neurological conditions happened. Also, a surprising association was detected between environmental residence compactness and discontinuation rates, with patients in urban areas having a higher rate of termination. Accordingly, these conclusions illustrate the need for personalized strategies in hypertensive residents to enhance long-term devotion to treatment. (Degli Esposti et al., 2002).",
+      "page_end": 15
+    },
+    {
+      "page": 15,
+      "y": 270.8780212402344,
+      "x": 108.0199966430664,
+      "w": 415.43599700927734,
+      "kind": "body",
+      "text": "Expired pharmaceutical medications own the potential to act as sustainable, ecofriendly anti-corrosion agents for a number of metals together with copper, aluminum, sabric iron, mild steel particularly in low pH or saline conditions. Their corrosion inhibition efficacy is controlled by the presence of functional sites or the composition of molecular compound, both of which control adsorption, mechanism with the metal exterior. In pursue of more efficient inhibitors, expired drugs are still being explored in hopes of being superior to conventional inhibitors. The conventional and expired drugs have comparable structure to traditional organic corrosion which are equipped with polar functional groups and π electrons, enabling strong coordination to metal surfaces and thereby reducing corrosion rates. These features support their performance as corrosion inhibitors(Baari et al., 2021). The organic compounds present in the expired medicines such as carboxylic acid, phenols, and amines act as an adsorption site on the metal surface, suspending electrochemical mechanism that promotes the rate of corrosion. Corrosion inhibition efficiency of these medicines depends on several parameters such as temperature, pH, inhibitor concentration, and immersion time. By optimizing these parameters inhibition efficiency can be improved (Bejandi et al., 2024). Anti-corrosion agents or corrosion inhibitors are considered significantly essential due to their cost-effectiveness, environmental protection, and technical efficacy. Despite extensive scientific research, most traditional organic inhibitors still exhibit toxicity, high cost to synthesize, particularly in marine conditions. In contrast, anti-hypertensive pharmaceuticals constitute a fast-growing global industry, reaching $22.5 million in 2018 and expected to reach $28.8 million by 2019 (Njoku et al., 2023).",
+      "page_end": 15
+    },
+    {
+      "page": 16,
+      "y": 72.48799133300781,
+      "x": 108.0199966430664,
+      "w": 418.3619613647461,
+      "kind": "body",
+      "text": "The continuous use of anti-hypertensive medicines frequently results in spare and expired stock, but concurrently offering an opportunity to reuse them as affordable corrosion inhibitors. Hypertensive medications have shown noteworthy efficiency in corrosion mitigation among all other pharmaceuticals while ensuring minimal impact on environmental (Ikeuba et al., 2022). Anti-hypertensive medicines protect metals by adsorbing to their surfaces, with inhibitory efficacy determined by ambient circumstances, metal surface qualities, interface potential, and the inhibitor's molecular features. These molecular characteristics include the number of active adsorption sites, molecule size, adsorption mode, capacity to generate metal complexes, and surface coverage (Abeng et al., 2022). First orally active medicine angiotensin-converting enzyme (ACE) inhibitor, Captopril, is widely used in the treatment of hypertension. It applies its antihypertensive effect by preventing the conversion of angiotensin 1 into angiotensin 2, which causes to decrease in vasoconstriction and dropped arterial blood pressure. By monitoring Renin angiotensin aldosterone system (RAAS), captopril inspires vasodilation and depresses peripheral vascular firmness, making it more operative in minor to moderate vital high blood pressure and as part of grouping regimens in resistant conditions. Abundant clinical studies confirm its ability to mitigate systolic and diastolic pressure of blood with high admissibility. Furthermore, its assistances extend to cardiovascular protection, together with uses in heart failure issues and after myocardial infarction handling (Frohlich et al., 1984). The drug captopril is a distinctive ACE inhibitor consumed orally to control hypertension, but its therapeutic significance is insufficient by rapid ingestion and suboptimal intestinal engagement. Recent advancements in nanotechnology, such as pH sensitive nanoparticles can regulate the transdermal transfer of drugs, have revealed elevated captopril resistivity, better skin penetration, and prolonged drug release. This progressive approach also investigates the bioavailability challenges; while conserving captopril’s well-recognized pharmacological behaviors, ACE inhibition lessens vasoconstrictive angiotensin II phases, reduces peripheral resistance, and also supports vascular protection. Advanced transdermal nanoparticle inventions may offer more reliable plasma concentrations and compact dosing requirements, which possibly will knowingly improve persistent compliance and continuing management of hypertension (Asghar et al., 2026).",
+      "page_end": 17
+    },
+    {
+      "page": 17,
+      "y": 125.88801574707031,
+      "x": 108.0199966430664,
+      "w": 418.21199798583984,
+      "kind": "body",
+      "text": "This study evaluates the use of expired captopril (CAP) (Brand name: Capoten), an angiotensin-converting enzyme (ACE), IUPAC name (2S) -1- {(2S)-2-methyl -3sulfanylpropanoyl} pyrrolidine -2- carboxylic acid inhibitor uses for the treatment of hypertension by hindering the change of angiotensin 1 to angiotensin 2. Its molecular weight is 217.29 g/mol. First oral active ACE inhibitor, it is effectively used for both acute and chronic regulation of blood pressure. especially in combination with mild diuretics. The typical daily dose is 150mg per day (Frohlich et al., 1984). CAP's functional groups —SH, —COOH, and —N are expected to promote adsorption onto the steel surfaces, forming a protective barrier due to electron donating ability. Electrochemical and computational methods will be used to evaluate CAP's effectiveness in a 1M carbonated HCl (Vaszilcsin et al., 2023).",
+      "page_end": 17
+    },
+    {
+      "page": 18,
+      "y": 72.50564575195312,
+      "x": 240.64999389648438,
+      "w": 156.35000610351562,
+      "kind": "caption",
+      "text": "Table 1.2: Profile of Captopril Drug"
+    },
+    {
+      "page": 18,
+      "y": 116.76802062988281,
+      "x": 121.45999908447266,
+      "w": 291.17000579833984,
+      "kind": "body",
+      "text": "Drug Used Captopril (Capoten)"
+    },
+    {
+      "page": 18,
+      "y": 223.92799377441406,
+      "x": 325.3900146484375,
+      "w": 66.95999145507812,
+      "kind": "heading",
+      "text": "217.29 g/mol"
+    },
+    {
+      "page": 18,
+      "y": 287.7980041503906,
+      "x": 124.22000122070312,
+      "w": 275.45001220703125,
+      "kind": "body",
+      "text": "Solubility Soluble in water Use For Hypertension and heart failure Structure",
+      "page_end": 18
+    },
+    {
+      "page": 19,
+      "y": 72.59033203125,
+      "x": 108.0199966430664,
+      "w": 148.26000213623047,
+      "kind": "heading",
+      "text": "1.3 Significance of study"
+    },
+    {
+      "page": 19,
+      "y": 108.72798156738281,
+      "x": 108.0199966430664,
+      "w": 418.27803802490234,
+      "kind": "body",
+      "text": "The thesis titled \"Repurposing expired captopril for sustainable corrosion inhibition in carbonated acidic medium\" is highly significant corrosion related studies. This study aims to mitigate two challenges simultaneously; corrosion of metal mild steel in carbonated low pH medium and the discarded expired pharmaceuticals. The anticipated approach offers an eco-friendly, low cost and sustainable anti-corrosion agent. To date, expired captopril as a corrosion inhibitor for metal mild steel has not been explored.",
+      "page_end": 19
+    },
+    {
+      "page": 19,
+      "y": 242.90032958984375,
+      "x": 111.73999786376953,
+      "w": 90.65999603271484,
+      "kind": "heading",
+      "text": "1.4 Hypothesis"
+    },
+    {
+      "page": 19,
+      "y": 279.0379943847656,
+      "x": 108.0199966430664,
+      "w": 418.51998138427734,
+      "kind": "body",
+      "text": "It is expected that expired drug captopril will efficiently adsorb onto the exterior of low and plain carbon steel in CO₂-rich hydrochloric acid solution, establishing a constant protective film, because of the availability of volatile and reactive functional sites such as -COOH, -SH, and -NH. This protective film may reduce the corrosion rate, will contribute as an environment friendly and maintainable alternative to conventional and toxic inorganic inhibitors.",
+      "page_end": 19
+    },
+    {
+      "page": 19,
+      "y": 413.3203430175781,
+      "x": 111.73999786376953,
+      "w": 146.2199935913086,
+      "kind": "heading",
+      "text": "1.5 Research Objectives"
+    },
+    {
+      "page": 19,
+      "y": 449.2900085449219,
+      "x": 126.0199966430664,
+      "w": 400.4480209350586,
+      "kind": "body",
+      "text": "i. To assess the inhibitory potential of expired captopril for plain carbon steel in ii. To elucidate the electronic and adsorption parameters via computational iii. To investigate the protective film created onto the steel surface using",
+      "page_end": 19
+    },
+    {
+      "page": 20,
+      "y": 72.7996597290039,
+      "x": 288.6499938964844,
+      "w": 93.260009765625,
+      "kind": "chapter",
+      "text": "CHAPTER 2"
+    },
+    {
+      "page": 20,
+      "y": 108.31961822509766,
+      "x": 227.57000732421875,
+      "w": 183.40997314453125,
+      "kind": "chapter_title",
+      "text": "LITERATURE REVIEW"
+    },
+    {
+      "page": 20,
+      "y": 147.7279815673828,
+      "x": 108.0199966430664,
+      "w": 415.67598724365234,
+      "kind": "body",
+      "text": "Hetero-cyclic compounds that contains nitrogen, sulphur, and oxygen atoms are wellrecognized metal anti-corrosion agents due to their electron donating ability that allow them to adsorb onto the metal surfaces by forming the protective film. Discarded expired pharmaceuticals, mostly of which have firm heterocyclic structures, might be act as environmentally friendly alternatives for corrosion inhibition. According to the report of Food and Drug Administration (FDA), almost 90% of drugs remain stable even after expiration, which offers an opportunity to mitigate pharmaceutical waste and alters the toxic inhibitors into green one (Hameed et al., 2022). A widely used carbon steel in the oil and gas industry, is highly susceptible to severe corrosion under low pH conditions. CAP's inhibitory efficacy in 2M Hydrochloric acid solution has been evaluated by using chemical and electrochemical methods. The presence of functional sites such as COOH, NH and SH, promote its adsorption, resulting in the formation of a protective layer onto the metal surface and results showed the inhibition efficiency up to 81.8%, which increased by increasing inhibitor concentration (El-Desoky et al., 2015). Expired pharmaceuticals drugs have verified prominent potential as an eco-friendly, corrosion inhibitors for low carbon steel, due to their heteroatom electron rich structures. Studies also revealed that expired drug amoxicillin in 1 M HCl reaches the inhibition efficiency greater than 85% by following the Langmuir adsorption isotherm (Gupta et al., 2017). Similarly expired drug cetirizine in 0.5 M H₂SO₄, shows 90% inhibition efficiency and act as mixed-type inhibitor. In the presence carbonated 3.5% NaCl, expired aspirin reveals a inhibition efficiency over 90% via chemical adsorption and by forming chelating compounds (Gupta et al., 2017). In this paper, researchers revealed that hydrazones are very effective corrosion inhibitors for low carbon steel in low pH solution. Particularly, the hydrazone compound 4(N, N-dimethylamino) benzaldehyde nicotinic hydrazone (DMABNH) confirmed noteworthy corrosion inhibition activity in Hydrochloric acid solution of 1 M, and it is confirmed by gravimetric (weight loss) method, and electrochemical impedance analysis. DMABNH works as a multi-functional corrosion inhibitor, by following the Temkin adsorption isotherm. Density functional theory (DFT) calculations revealed that the protective layers of inhibitor molecules on metal surface is developed by the electron-donating groups of inhibitor (Vaszilcsin et al., 2023).",
+      "page_end": 21
+    },
+    {
+      "page": 21,
+      "y": 167.28797912597656,
+      "x": 108.0199966430664,
+      "w": 418.46602630615234,
+      "kind": "body",
+      "text": "The process of rusting of low-carbon steel in CO₂-saturated acidic environment is often stated by means of sweet corrosion. It remains a challenge in oil and gas (fluid) pipelines due to the formation of carbonic acid which accelerates the process of corrosion. This work explored the essential electrochemical methods and identified how iron suspension and carbonic acid reduction directs the corrosion behavior. These findings emphasize that Ferrous carbonate scales mitigate corrosion rate only when system is stable and adherent otherwise degrade under high velocity systems (Vaszilcsin et al., 2023). This work explores the potential application of an expired pharma compound, Fluimucil containing the active constituent N-acetylcysteine (NAC), as an ecofriendly anticorrosion agent for bronze in two aggressive conditions: mimic acid rain with pH 3.4 and 3.5% NaCl solution. Potentio-dynamic polarization (PDP) and Electrochemical impedance spectroscopy (EIS) tests revealed that NAC of fluimucil acts primarily as a cathodic-type inhibitor. The inhibition efficacy increases by increasing the concentration of NAC, achieving 90.2% in acid rain at 6 mM and 86.7% in saline 36 mM concentration of NAC. Adsorption behavior of NAC corrosion inhibitor on the bronze surface was defined by the Langmuir adsorption, showing both physical and chemical relations. EDX and SEM and analysis revealed that visible samples specified mitigated pitting and deposition of halides and oxides. These findings reveal that the expired fluimucil drug represents an eco-friendly and a promising option for the protection of bronze, requiring the further investigation of its long-term stability and wider potential applicability (Varvara et al., 2025). This study examines the potential of expired sumatriptan medicine (an anti-migraine medicine), as a green anti-corrosion agent for low carbon steel or mild steel subjected to 1 M hydrochloric acid solution. By using electrochemical techniques such as impedance spectroscopy and polarization combining with surface characterization techniques, the expired sumatriptan was detected to behave as both cathodic and anodic corrosion inhibitor, achieving almost 94% inhibition efficiency at the optimum concentrations. The adsorption isotherm Langmuir describes the strong interaction of inhibitor to the surface of metal. SEM and computational analysis further described a protective, uniform layer by inhibitor and also minimal surface degradation in the presence of inhibitor. Resultantly, these findings highlight the potential of expired sumatriptan drug as a low cost and environmentally non-toxic corrosion control agent in low pH conditions (Renuka et al., 2025).",
+      "page_end": 22
+    },
+    {
+      "page": 22,
+      "y": 208.68800354003906,
+      "x": 108.0199966430664,
+      "w": 418.23616790771484,
+      "kind": "body",
+      "text": "This study investigates the potency of an expired drug (thiocolchicoside, ETC) as a sustainable corrosion inhibitor for 1040 carbon steel in 1 M HCl medium, employing the gravimetric method, the potentio-dynamic polarization (PDP) and the impedance spectroscopy (EIS) techniques. Inhibition efficiency increases by increasing the concentration of ETC drug, reaching approximately 93.3%, 90.7% and 91.4% by EIS, polarization, and weight loss respectively. However, by increasing temperature the inhibitor performance is reduced (at 298 K approximately 91.8% to 78.6% at 318 K) at a 400ppm concentration. Inhibitor ETC adsorbs strongly onto the surface of metal by forming a protective film, that increases resistance while lowering current density. The polarization technique reveals that ETC acts as a mixed (cathodic and anodic) type inhibitor, and surface morphology methods such as SEM, FTIR and AFM, confirms the establishment of a uniform and less damaged surface of steel, following inhibitor application (Motawea et al., 2025). This research work examines the use of outdated Remdesivir medicine as an ecofriendly corrosion inhibitor in 1 M HCl medium for carbon steel. Electrochemical impedance spectroscopy and potentio-dynamic polarization revealed over 97% corrosion inhibition efficiency at 1000 ppm concentration, characterized by elevated charge flow resistance and lowered current density. Computational modeling showed strong adsorption with adsorption energies of almost –205.69 kcal/mol in gas state and –144.314 kcal/mol in solution state, implying the creation of a stable protective film. The process of inhibition arises from a combined physisorption and chemisorption mechanism involving nitrogen and oxygen heteroatoms. Overall, both the experimental findings and computational modeling show that drug Remdesivir is an excellent green corrosion inhibitor and an effective way for repurposing expired medicines (Ali et al., The expired drug ciprofloxacin was assessed as an anti-corrosion agent in 0.1 M HCl solution for mild steel, employing gravimetric analysis, surface morphology through SEM, and molecular simulations. The compound ciprofloxacin achieved a maximum corrosion inhibition efficiency of approximately 97.72% at 0.009 M concentration.",
+      "page_end": 23
+    },
+    {
+      "page": 23,
+      "y": 155.28797912597656,
+      "x": 108.0199966430664,
+      "w": 418.19991302490234,
+      "kind": "body",
+      "text": "SEM micrographs revealed that the mild steel surface treated with ciprofloxacin was smoother comparatively and demonstrated reduced corrosion deformities, showing the establishment of a protective layer. The molecular dynamic simulations significantly confirmed, ciprofloxacin adsorption on the steel-110 surface, with a combining energy of approximately −474.582 kcal/mol significantly greater than that of ampiclox and ampicillin drugs. Adsorption mechanism followed the Langmuir adsorption isotherm, showing unimolecular film adsorption behavior both by the theoretical calculations and practical experiments (Nunach et al., 2025). This study investigates the capability of expired drug as an anto-corrosion agent for mild steel in 1.0 M HCl medium, via the gravimetric method, electrochemical techniques consist of potentio-dynamic polarization analysis and impedance spectroscopy technique, and surface examination methods. Corrosion inhibitor exposed high efficiency, over 90%, and it enhanced by enhancing concentration of inhibitor. Investigation also confirmed the inhibitor behaves as a mixed (both anodic and cathodic) type inhibitor; it affected both anodic metal loss and cathodic hydrogen release reactions. The adsorption process obeyed the Langmuir adsorption process, revealing mono-layer adsorption and automated surface masking. SEM studies showed a uniform, less corroded surface of steel when showed to the expired medicine. Thermodynamic techniques showed that adsorption was unprompted and energetically beneficial, embracing both physical and chemical adsorption interactions (Renuka et This work explores the inhibition potential of an expired rosuvastatin drug for low carbon steel in H₂SO₄ (0.5 M) and HCl (1.0 M) by using different electrochemical techniques. The inhibition efficacy is enhanced by increasing the drug amount, achieving a peak of nearly 92% at 600 ppm before decreasing at higher concentrations slightly.The polarization studies reveal that it acts both as a cathodic and an anodic inhibitor, hydrogen evolution and dissolution inhibitor, respectively. It was investigated that adsorption followed the Langmuir adsorption isotherm essentially, showing the monolayer adsorption, while thermodynamic analysis showed an uncontrolled process involving both chemical and physical processes. SEM analysis revealed uniform and less corroded surfaces of steel when the inhibitor was present. Even though the protective effect of expired rosuvastatin lessened at higher temperatures, these results revealed that it is a feasible and environmentally friendly anti-corrosion agent (Kaur et This study investigated the expired drug megavit, which contains a zinc vitamin additive, as a sustainable anti-corrosion inhibitor for carbon steel in HCl solution of 1.0 M. Electrochemical methods showed that inhibition efficiency increased by increasing inhibitor concentration but decreased at elevated temperature. Potentio-dynamic polarization showed it act as mixed-type inhibition, both an anodic and a cathodic inhibitor. EIS techniques further demonstrated the formation of an adsorbed protective film, shown by increased charge-transfer resistance. The adsorption behavior obeys the Langmuir isotherm. Electrochemical results highlight the stability of the findings and support the reuse of expired megavit as an effective anti-corrosion agent in low pH industrial systems (Hameed et al., 2021).",
+      "page_end": 24
+    },
+    {
+      "page": 24,
+      "y": 405.0580139160156,
+      "x": 108.0199966430664,
+      "w": 418.23604583740234,
+      "kind": "body",
+      "text": "The gravimetric studies were investigated to assess the expired Augmentin drug as an anti-corrosion agent for metal copper in HCl solution. The inhibitor showed significant protection, which increased by increasing the concentration of the inhibitor and reduced by increasing temperature. The adsorption of the inhibitor onto the surface of metal obeyed the Langmuir adsorption isotherm, indicating monolayer physisorption, consistent with the Gibbs free energy values. Thermodynamic calculations, including the activation energy values, confirmed that the adsorption mechanism occurs automatically. Jointly, the results confirm that an expired Augmentin drug is a highly effective and environmentally friendly copper corrosion inhibitor in low pH solution (Ahmed et al., 2023). An expired drug, terazosin, has been tested as an efficient corrosion agent for carbon steel 1018 in 1M HCl solution. The corrosion rate is lowered by increasing the concentration of inhibitor. The electrochemical tests showed that it acts as a mixed-type corrosion inhibitor, restraining both cathodic and anodic reactions. Adsorption studies revealed that the inhibitor molecules formed a protective layer onto the surface of steel, consistent with conventional adsorption isotherms. Surface analysis revealed markedly less corrosion degradation when terazosin was used as an inhibitor, and the computational studies supported these findings by showing strong adsorption and promising molecular features with the metal (Shoair et al., 2024).",
+      "page_end": 25
+    },
+    {
+      "page": 25,
+      "y": 125.88801574707031,
+      "x": 108.0199966430664,
+      "w": 418.5200424194336,
+      "kind": "body",
+      "text": "This study inspected the potential of an expired ampicillin drug as an anti-corrosion agent for metal, mild steel in a hydrochloric acid (5%) medium, by using a combination of the weight loss method also known as gravimetric method, EIS, PDP, contact-angle analysis, and SEM-EDS surface characterization, over a temperature fluctuating from 25° to 55°C. Results displayed an remarkably high defensive efficacy, surpassing 95% at 55°C temperature and 10 milli Molar concentration, thus enhancing the reusing of expired antibiotics for corrosion mitigation. The EIS analysis also exhibited a noteworthy increase in the charge-transfer resistance, showing the creation of the strong protective film on the surface of metal. Furthermore, PDP studies showed that the ampicillin drug behaves as a mixed-type inhibitor, concurrently lessening the rates of anodic suspension and cathodic hydrogen development, leading to a considerable reduction in the corrosion current density. Adsorption studies showed that the inhibitor obeyed the Langmuir adsorption method, signifying unprompted monolayer adsorption through both chemical and physical relations. Furthermore, EDS and SEM studies confirmed these findings by revealing a finer and more consistent protective film with very less corrosion products on inhibited steel coupons. These deductions mutually approve expired ampicillin as a highly competent, environmentally stable, and durable anti corrosion agent with strong capability for using in highly acidic industrial systems while supporting to the lessening of pharmaceutical waste (Alamry et al., 2023). This study explores the efficacy of the expired drug called Dogmatil (sulpiride) as an anti-corrosion agent for metal, carbon steel, in 1 M hydrochloric acid solution. It was assessed through experimental techniques comprising of electrochemical, gravimetric method and theoretical findings. Maximum inhibition, 98.3%, was observed at 318 K and 150 ppm temperature and concentration respectively, with inhibition efficiency enhancing in combination with temperature and concentration. Adsorption behavior followed the Langmuir absorption isotherm, indicating monolayer coverage. The polarization experiments showed that both cathodic and anodic reactions were stopped. Thermodynamic calculations and activation factors further determined the inhibition process. The surface examination is done via SEM, AFM, FTIR, and EDX showed a protective film development, whereas theoretical results validated the experimental findings, revealing vigorous corrosion protection by the expired Dogmatil drug (Nasr This research focuses on the efficiency of the expired Carbimazole (anti-thyroid medicine) as a long-term anticorrosive agent for the plain carbon steel immersed in 0.5 M HCl solution via the density functional theory calculation and experimentally using the weight loss method. The results showed that efficiency increased with the increase in drug concentration, attaining about 84.95% in 100 ppm at 30°C, implying that the expired drug can efficiently prevent steel corrosion. The adsorption of carbimazole molecules onto the steel surfaces occurs through the Langmuir isotherm, suggesting that it happens spontaneously with monolayer coverage. Thermodynamic calculations confirmed the mixed chemisorption and physisorption process. Theoretical results like HOMO-LUMO energies, dipole moments, energy gap, hardness, and softness characteristics were consistent with experimental results, illustrating the high adsorption capability of carbimazole. The computational and experimental findings show that expired Carbimazole offers an eco-friendly and cost-effective corrosion inhibition solution, while concurrently addressing the matter of pharmaceutical waste management. (Al-abbasi et al., 2021).",
+      "page_end": 26
+    },
+    {
+      "page": 26,
+      "y": 444.4179992675781,
+      "x": 108.0199966430664,
+      "w": 418.2241439819336,
+      "kind": "body",
+      "text": "This paper investigated the effectiveness of expired closantel (C₂₂H₁₄Cl₂I₂N₂O₂) drug, as a corrosion inhibitor for carbon steel in low pH environment. The experimental measurements and computational modelling to investigate the effectiveness of expired closantel (C₂₂H₁₄Cl₂I₂N₂O₂) as a corrosion inhibitor for carbon steel in acidic media. Closantel effectively adsorbs onto the surface of steel through both chemical and physical interactions, forming a firm protective layer that avoids electrochemical reactions. At an optimal dose of about 800 ppm, the drug attained nearly 95.5% inhibition efficacy. The adsorption mechanism obeyed to developed adsorption isotherms, revealing spontaneous, strong, and stable mandatory to the surface of metal. Inhibitor’s properties of losing electrons and interacting with active sites were identified through theoretical and computational techniques, hence corroborating the findings from the investigations. The surface analysis proved that there was indeed a formation of a protective film, confirming that the used closantel compound is an efficient and eco-friendly corrosion inhibitor. (Bejandi et al., 2024).",
+      "page_end": 26
+    },
+    {
+      "page": 27,
+      "y": 72.48799133300781,
+      "x": 108.0199966430664,
+      "w": 418.21199798583984,
+      "kind": "body",
+      "text": "In this experiment, both experimental and computer simulations were used in determining the effectiveness of the expired ethambutol drug as a corrosion inhibitor for low carbon steel exposed to 0.5 M HCl. Results from gravimetry test, EIS analysis, PDPE study, and SEM show that the expired ethambutol provides excellent surface protection, with the inhibition efficiency of over 95% when used at 1000 ppm concentration. The corrosion inhibitor ethambutol operates as a mixed type inhibitor, slowing down the anodic dissolution reaction as well as cathodic hydrogen evolution reaction. The inhibitor particles bind according to the Langmuir absorption isotherm, with planned free energy moralities showing a unprompted procedure including both physisorption and chemisorption. The DFT analysis showed that the drug has a high electron-donating capability, while molecular dynamics replications showed that it adsorbs in a steady planar configuration on the steel surface. The strong association between theory and experiment establishes expired ethambutol as an effective, sustainable, and environmentally friendly corrosion inhibitor in low pH conditions (Dahiya et al., 2018). This study inspected near-infrared (NIR) analysis to chemometric modeling techniques for the prompt detection of expired levofloxacin drugs. The spectra from five brands of expired and unopened samples were collected analyzed, and main characteristics were separated by using the Relief algorithm. The principal component analysis (PCA) identified distinct clustering patterns, and classification was applied by using a DDSIMCA model built from 70 training samples. The method was confirmed by 162 selfgoverning samples, involving 34 unused and 128 expired medicines, and established a sensitivity of 97% and a efficiency of 100%.These findings show that NIR study joint with chemometrics is a non-invasive, fast, and consistent technique for observing expired medicines, with remarkable consequences for pharmacologic quality control and waste disposal administration (H. Chen et al., 2019). This study investigated that the expired Detralex drug, which is normally discarded as pharmaceutical waste, exhibits efficient corrosion inhibition performance for metal zinc in acidic environments. Experimental findings indicated that the higher the concentration of the expired Detralex, the more significantly it reduced the rate of corrosion by increasing surface coverage. The Detralex acted as both an anodic and cathodic inhibitor, dissolving zinc and cathodic surface reactions, respectively, while at the same time forming a protective layer. Surface morphology techniques showed that the zinc surface survived smoother and with less deterioration after treatment. In addition, computational modelling and simulation studies provided the high inhibition efficiency by illustrating the robust adsorption of the inhibitor molecules onto the zinc metal surface. The investigation highlights that the expired Detralex can be reused as an economical, eco-friendly, and sustainable solution for corrosion inhibition (Ovari et The corrosion inhibition performance of the organic compound 5-(3-hydroxyphenyl)3-carboxyisoxazole for mild steel in 1.0 M hydrochloric acid media was calculated by using the techniques of weight loss and electrochemical, showing that inhibition efficiency was increased with increasing inhibitor concentration and had reached high efficiency at the optimal concentrations. The study involved temperature variation analysis, revealing that physical adsorption had played a vital role in inhibitor adherence onto the surface of metal, along with that density functional theory (DFT) gave knowledge about electronic descriptors such as HOMO and LUMO energies, suggesting strong electron donation that triggers adsorption and protective film formation. The combination between experimental and theoretical methods showed that this carboxyisoxazole derivative acted as an efficient and environment friendly corrosion inhibitor in acidic environments (Naisan et al., 2025).",
+      "page_end": 28
+    },
+    {
+      "page": 28,
+      "y": 485.8179931640625,
+      "x": 108.0199966430664,
+      "w": 418.21199798583984,
+      "kind": "body",
+      "text": "Three novel organic compounds based on benzo[h]quinoline hydrazone derivatives prepared and showed as corrosion inhibitors for carbon steel in 1.0 M hydrochloric acid solutions by a combination of techniques like spectroscopic characterization and electrochemical analysis. Potentiodynamic polarization and electrochemical impedance spectroscopy measurements revealed that those compounds acted as mixed-type corrosion inhibitors, importantly lessening corrosion current density and increasing charge transfer resistance. Surface analysis confirmed the formation of a layer of resistive inhibitor, and maximum corrosion inhibition efficiencies were attained at higher inhibitor concentrations, manifesting the potential of benzoquinoline hydrazone derivatives as agents that are effective corrosion control  (Sayed et al., 2023). A study searching for a novel hydrazone derivative, N'-(furan-2-ylmethylene)-2-(5methoxy-2-methyl-1H-indol-3-yl) acetohydrazide, showed great corrosion protection for steel rebar in simulated chloride-contaminated concrete pore solutions over extended immersion times. The inhibitor showed strong adsorption onto the steel surface, resulting in corrosion protection for up to 720 hours, confirmed by X-ray photoelectron spectroscopy and electrochemical tests. Atomistic simulations further showed the making of covalent bonds between the inhibitor’s active sites and the iron surface, revealing the molecular-level mechanism of corrosion mitigation by strong adherence to the surface  (Subbiah et al., 2023).",
+      "page_end": 29
+    },
+    {
+      "page": 29,
+      "y": 206.64796447753906,
+      "x": 108.0199966430664,
+      "w": 418.21199798583984,
+      "kind": "body",
+      "text": "Detailed literature on carbon steel corrosion inhibition in hydrochloric acid surroundings has shown that a big range of organic molecules and nano-materials, that include ionic liquids, surfactants, and polymeric inhibitors, follow the same experimental analytical methodologies—weight loss, potentiodynamic polarization, and electrochemical impedance spectroscopy. These compounds are classified by characteristics, such as heteroatom content and aromatic systems, which trigger their adsorption behavior. The overall data shows that many organic-based inhibitors demonstrate protective ability by forming adsorbed films at the metal/solution interface, following Langmuir or related adsorption isotherms, affecting the importance of molecular design in efficient corrosion inhibition (L. Chen et al., 2022). The design of new hydrazone members for corrosion inhibition on N80 low carbon steel in highly concentrated hydrochloric acid solutions revealed that these composites show high inhibition efficacies in tough acidic conditions. The experimental analysis such as weight loss measurements, polarization curves, and electrochemical impedance spectroscopy highlighted important reduction of corrosion rates with increasing inhibitor concentration. The study is also applied to activation energy and Arrhenius analysis to understand temperature effects on inhibition performance. Such multimethod analysis explained that hydrazone derivatives give effective corrosion protection through strong adsorption and film formation on the steel surface (Naisan et A review on corrosion inhibitors covering both inorganic and organic types demonstrated how inhibitors mitigate corrosion by adsorption and barrier film formation, especially in acidic media. Review confirmed that in the presence of heteroatoms and conjugated electron donating systems in organic inhibitors enhances electron donation to the surfaces of metal, thus educating their inhibition mechanism. It also revealed that eco-friendly and biological supermolecules are coming out as operative alternatives to outdated toxic inhibitors, both electrochemical and spectroscopic proof supporting their defensive mechanisms. Such detailed investigations give a robust conceptual framework for associating diverse classes of inhibitors that are used in corrosion studies (M. A. Ahmed et al., 2024).",
+      "page_end": 30
+    },
+    {
+      "page": 30,
+      "y": 165.2480010986328,
+      "x": 108.0199966430664,
+      "w": 418.1760482788086,
+      "kind": "body",
+      "text": "The recent review was carried out through heterocyclic molecules as inhibitors of iron alloys corrosion during industrial practices such as acid cleaning, pickling, and oil-gas applications. This demonstrated the ability of heterocyclic molecules containing either N, P, O, and S to be effective inhibitors because of their lone electron pairs and aromaticity, which facilitate high absorption capability on metallic surface. This is an evaluation of their role in industry due to their ease of production and implementation making them crucial in inhibiting corrosion in many practical conditions involving aggressive low pH mediums (Singh et al., 2024). The current review, which accurately assesses the liability of expired drugs as anticorrosive agents, indicates that expired drugs have the potential of acting as anticorrosives because of their abundance, ability to absorb, and eco-friendly nature. This review contained applications across several metals and surroundings, noticing that adsorption corrosion inhibitors are significantly used in different operations such as for cooling water, de-icing the solutions, and in metal processing, with dynamic performance enhancements shown in numerous experimental contexts. This study supports the wider feature of reutilizing expired drugs for sustainability and environment friendly corrosion inhibition (Vaszilcsin et al., 2023). From the study of new porphyrins, it was evident that the new porphyrins were effective corrosion inhibitors for the SS304 stainless steel metal in low acidic solutions (2 M HCl). Electrochemical impedance spectroscopy and potentiodynamic polarization were employed in the study, and it was observed that there was an increase in the charge transfer resistance and reduction in the corrosion current densities with the introduction of the inhibitor. The adsorption of the porphyrins on the SS304 stainless steel surface and the Langmuir adsorption isotherm agree with theoretical calculations. This proves that the use of macrocyclic organic compounds in the corrosion inhibition process is efficient, which forms the basis of designing complex inhibitors for different alloys. (Fouda et al., 2023).",
+      "page_end": 30
+    },
+    {
+      "page": 31,
+      "y": 72.48799133300781,
+      "x": 108.0199966430664,
+      "w": 418.15206146240234,
+      "kind": "body",
+      "text": "This study explores the effectiveness of green corrosion inhibitors, for instance, essential oil derived from the seeds of Cuminum cyminum, that natural compounds are capable of effectively reducing the corrosion rate of low carbon steel in hydrochloric acid medium, achieving corrosion inhibition efficiencies ranging between ~80% and nearly 100% under varying concentrations. Electrochemical analysis indicated that there were physical adsorption and protective film formation processes involved, whereas theoretical modeling helped comprehend the nature of interaction between organic compounds and metal surfaces (Rizi et al., 2023). The corrosion protection investigations on the Schiff base inhibitors that can be used for EN3B low carbon steel in low pH chloride solution (3.5% NaCl at low pH 1.5) showed excellent properties, whereby the best functioning one exhibited inhibition efficiency of up to 99.8%. These inhibitors were synthesized and characterized by means of mass spectrometry, FTIR, NMR, and X-ray diffraction for precise structure elucidation. Electrochemical analyses revealed their efficient anti-corrosion properties, whereas surface analysis indicated the formation of adsorbed organic film that minimized the corrosive reaction. Molecular dynamic simulation provided that adsorption of these inhibitor molecules on the surface of steel increased the efficacy, while also improved the reputation of the aligned molecule structure and presence of donor electron groups for achieving better corrosion protection (Talat et al., 2023). The Schiff base inhibitor, 3-((5-mercapto-1,3,4-thiadiazol-2-yl)imino)indolin-2-one (MTIO), demonstrated excellent inhibition capabilities for mild steel exposed to accelerated corrosion under acidic conditions (1 M HCl) using mass loss and electrochemical studies. Results from potentiodynamic polarization and impedance experiments revealed that the inhibitor reduced the rate of corrosion currents while increasing the charge transfer resistance, indicating a reduction in anodic and cathodic reactions. Additionally, surface morphological analyses also confirmed the adsorption behavior of MTIO on mild steel, where MTIO-inhibited solutions resulted in smoother surfaces than those without inhibition. Moreover, density functional theory (DFT) offered theoretical insight regarding the electronic structure of MTIO that promotes strong adsorption capabilities of the molecule (Betti et al., 2023). These eco-friendly bis Schiff base compounds exhibited good corrosion inhibition efficiencies in their effects on the AISI 1020 carbon steel submerged in hydrochloric acid solutions, with some of the synthesized compounds providing as much as 98% corrosion inhibition efficiency under specific experimental conditions. These compounds were confirmed by electrochemical studies using gravimetric analysis and polarization method to be capable of adhering to the steel surface following the ElAwady adsorption isotherm, thus creating an effective organic coating which prevented further corrosion attack. The larger size of the molecules and their heteroatoms facilitated electron transfer from the compounds to the metal surface. The current study was directed at designing more efficient corrosion inhibitors with many active adsorption centers that effectively perform their functions in corrosive environments (Valbon et al., 2023).",
+      "page_end": 32
+    },
+    {
+      "page": 32,
+      "y": 289.4779968261719,
+      "x": 108.0199966430664,
+      "w": 418.3141098022461,
+      "kind": "body",
+      "text": "Corrosion inhibiting properties of bio-based ionic liquids such as choline hexanoate were studied in hydrochloric acid solution (5% HCl). The results of corrosion inhibition studies exhibited excellent corrosion inhibition properties of the ionic liquid with the use of experimental and theoretical approaches. The ionic liquid acted as a mixed-type inhibitor by lowering the anodic oxidation of mild steel and cathodic reduction of hydrogen ions in the solution, and increased its efficiency as a corrosion inhibitor in proportion to the increase in inhibitor concentration. Choline hexanoate adsorbed on the steel surface through interaction between the functional groups of the ionic liquid and iron atoms forming a barrier layer and limiting corrosion reactions (Aslam et al., Efficiency of an expired cefazolin used as a corrosion inhibitor on the copper metal in 0.5M HCL medium was extensively examined using weight loss technique, electrochemical impedance spectroscopy, potentiodynamic polarization and electrochemical frequency modulation techniques. From the results, efficiency improved with increased concentrations of the drug and reached about 87% at optimum temperature. The protective ability was, however, compromised by higher temperatures. The drug adsorption process followed Temkin adsorption isotherm, illustrating high interaction between inhibitor molecule and metallic surface. Analysis of surface revealed formation of a protective layer that significantly reduced corrosion damage. The above findings clearly show that expired cefazolin effectively acts as an eco-friendly corrosion inhibitor (Alsaiari et al., 2024).",
+      "page_end": 32
+    },
+    {
+      "page": 33,
+      "y": 72.48799133300781,
+      "x": 108.0199966430664,
+      "w": 418.3700180053711,
+      "kind": "body",
+      "text": "The inhibitive properties of the old glibenclamide on the corrosion of carbon steel in a 1 M HCl medium were evaluated using gravimetric and electrochemical techniques. The findings revealed that there was a noticeable decrease in the rate of corrosion with an increase in the inhibitor concentration, reaching an optimum efficiency value of around 84.5%. The results of the polarization test suggested that there was mixed inhibition behavior, which implied that both anodic and cathodic reactions were inhibited. Adsorption analysis revealed that the molecules of the inhibitor were spontaneously attached to the metal surface, causing the formation of a protective film. This study assessed the anti-corrosion characteristics of the anti-hypertensive medication, Prinivil, on mild steel immersed in 1M HCl by employing both experimental and computational methods. The results of the electrochemical analysis indicated that the efficiency of inhibition was more than 97% at high concentrations of the compound. Adsorption analysis showed that the adsorption pattern followed the Langmuir equation, which is an indication of monolayer coverage on the surface of the mild steel. Computational studies carried out via density functional theory and molecular dynamics simulation techniques also indicated significant interaction between the heteroatoms in the molecules and the metal surface (Thakur et al., 2024). The ability of the expired amiodarone to inhibit the corrosion of mild steel in 1 M HCl was analyzed by gravimetry, electrochemistry, and surface analysis. It can be seen that the presence of the expired amiodarone resulted in a significant decrease in the corrosion rate, which depends on the increase in the concentration of the inhibitor. The thermodynamic study showed that the spontaneous adsorption of molecules takes place on the surface of steel, as predicted by Temkin's adsorption isotherm (Sheit et al., 2024). The inhibition efficiency of old Augmentin towards steel in acid solution has been determined through gravimetric, calorimetry, and chemical analysis methods. The findings revealed that there is a progressive increase in the efficiency with increasing concentration of the inhibitor, which attained maximum value of 97.8%. Increase in temperature decreased the inhibition efficiency, suggesting that the process of inhibition is adsorption controlled (Abdel Hameed et al., 2022). An extensive analysis of organic corrosion inhibitors for mild steel in hydrochloric acid solutions revealed that adsorption plays a key role in their mode of action. The efficiency of these inhibitors is highly correlated with the availability of heteroatoms like nitrogen, sulfur, and oxygen. Electrochemical methods were also mentioned as valuable tools for assessing the effectiveness of these inhibitors. Additionally, there has been increasing focus on environmentally friendly methods of corrosion inhibition (Shwetha et al., 2024).",
+      "page_end": 34
+    },
+    {
+      "page": 34,
+      "y": 189.9679718017578,
+      "x": 108.0199966430664,
+      "w": 418.3700180053711,
+      "kind": "body",
+      "text": "The inhibitory efficiency of sulfaquinoxaline drug past its expiry date on carbon steel immersed in 1 M HCl medium was evaluated using electrochemical and surface analysis techniques. The drug was found to cause considerable decrease in corrosion current density, indicating its ability to inhibit corrosion reactions. It was also established through adsorption analysis that the heteroatoms present in the structure helped in spontaneous adsorption on the steel surface, providing a barrier to the attack of corrosive ions (Ali et al., 2025). Corrosion inhibition efficiency of green organic compounds for mild steel in acidic media has been studied, giving due importance to adsorption characteristics and thermodynamics. It was found that organic inhibitors effectively inhibited corrosion reactions by providing a protective layer on the metallic surface through adsorption. Physical and chemical modes of adsorption were found to be responsible for the inhibition process, with temperature and concentration of inhibitors being significant parameters (Raisemche et al., 2024). Inhibition efficacy of leaf extract of Pistia stratiotes against mild steel in 1 M HCl solution was found to exceed 93% efficiency. Electrochemical studies revealed that the type of inhibition was of the mixed type and that it inhibited both anodic and cathodic processes. The adsorption process of the phytochemicals on the metal was found to follow the Langmuir isotherm (Carmona-Hernandez et al., 2024). A great deal of review studies on the effectiveness of biomacromolecules as corrosion inhibitors based on green chemistry principles revealed that the formation of a thin protective film is the key property of such inhibitors. The efficiency of inhibitor molecules was found to be influenced by molecular structure, inhibitor concentration, and temperature, as several functional groups improve corrosion inhibition. This theoretical background is crucial in the development of expired medicines as corrosion inhibitors (Talha et al., 2025).",
+      "page_end": 34
+    },
+    {
+      "page": 35,
+      "y": 72.48799133300781,
+      "x": 108.0199966430664,
+      "w": 418.1640853881836,
+      "kind": "body",
+      "text": "Recent research highlights the significance of developing green corrosion inhibitors that are environmentally friendly and highly effective. Various organic molecules, waste drugs, and plant extracts have gained considerable attention as possible substitutes for traditional corrosion inhibitors. It is anticipated that ongoing research in which experimental data is coupled with theoretical analysis will facilitate the advancement of the next generation of eco-friendly corrosion inhibitors (Chen et al., From the evidence gathered from the adsorption experiments, the effectiveness of the inhibitor in adsorbing at the metal surface determines the effectiveness of corrosion inhibition. The most common models of adsorption behavior are Langmuir and Temkin adsorption isotherms. Efficient adsorption favors the creation of a protective film that inhibits metal dissolution, whereas the thermodynamic constants, especially the adsorption Gibbs free energy, can be used to distinguish the spontaneity and nature of the adsorption process (Chen et al., 2022). The current literature emphasizes the possible use of expired medications as inhibitors of corrosion. As per these studies, most expired drugs possess the chemical energy and active sites needed for the adsorption on metal surfaces, with electrochemical techniques proving to be quite effective for copper and steel surfaces at low pH. The reviews emphasize the practical applications of recycling expired medicines, which reduce the wastage of pharmaceuticals as long as cheap corrosion inhibition is achieved (Vaszilcsin et al., 2023). Utilization of pharmaceutical waste as corrosion inhibitors provides a sustainable solution to waste management. There is evidence showing that expired medicines serve well in inhibiting corrosion, thereby helping prevent environmental contamination and promoting green chemistry and circular economy in materials science (Vaszilcsin et al., Heteroatoms like nitrogen, oxygen, and sulfur significantly contribute to corrosion inhibition through improved adsorption. Such atoms promote the donation of electrons to metal surfaces through coordination bond formation. Thus, molecules that contain heteroatoms demonstrate higher inhibition efficiency (Chen et al., 2022).",
+      "page_end": 35
+    },
+    {
+      "page": 36,
+      "y": 72.48799133300781,
+      "x": 108.0199966430664,
+      "w": 418.3440170288086,
+      "kind": "body",
+      "text": "Several studies have proved that molecular architecture plays a vital role in determining inhibition efficacy, with heteroatoms, aromaticity, and molecular size being important factors. Compounds that contain several adsorption sites ensure high surface coverage and metal affinity, leading to improved electron transfer capabilities and protective film formation (Verma et al., 2024). Surface characterization tools including SEM, AFM, and XPS are commonly used to evaluate inhibition efficiency. These analytical techniques provide insights into surface morphology and the formation of protective layers. Inhibited surfaces exhibit reduced roughness and fewer corrosion pits, in agreement with electrochemical results (Alharthi Gibbs energy, enthalpy, and entropy are among thermodynamic quantities that have helped explain corrosion inhibition phenomena. Negative Gibbs energy signifies spontaneous adsorption, whereas enthalpy is used to define the energetics of the adsorption process and stability of the adsorption layer (Al Amiery et al., 2022). Organic ecofriendly inhibitors represent potential alternatives to common poisonous inhibitors. Organic substances lower corrosion activity via formation of a stable adsorbed film onto steel surface. Biodegradability and safety of these substances contribute to the feasibility of their use as corrosion inhibitors in acidic conditions (Verma et al., 2024). Density function theory (DFT) and molecular dynamics are computational techniques that assist in the analysis of mechanisms involved in corrosion inhibition. These techniques provide insights about adsorption energies and electronic interactions, and the results from the computation match experimental data, thereby helping to choose efficient inhibitors (Mahdi et al., 2022). A majority of corrosion inhibitors operate as mixed-type inhibitors whereby both anodic and cathodic electrochemical processes are inhibited simultaneously. Polarization curves usually exhibit changes in both the anodic and cathodic sides with the presence of inhibitors. Such an approach significantly increases the efficiency of the inhibitors, especially in highly corrosive acidic media (Chen et al., 2022).",
+      "page_end": 36
+    },
+    {
+      "page": 37,
+      "y": 72.48799133300781,
+      "x": 108.0199966430664,
+      "w": 418.2359848022461,
+      "kind": "body",
+      "text": "Temperature effects have also been extensively evaluated in terms of their impact on the efficacy of the inhibitors. The results indicate that the effectiveness decreases with rising temperature due to the desorption process of the molecules. Thermodynamics indicates that the adsorption process is usually an exothermic reaction (Al Amiery et Environmental awareness has promoted the design of eco-friendly corrosion inhibitors from natural resources. Extracts from plants and readily degradable organic materials have proven to substantially inhibit corrosion in acidic conditions. They attach to metal surfaces through functional groups, creating protective layers. Electrochemical tests and surface analysis validate the decreased rate of corrosion, supporting their significance in sustainable corrosion management (Verma et al., 2024). The effectiveness of oxazole derivatives in preventing mild steel corrosion in hydrochloric acid solutions has been studied by gravimetric analysis and electrochemistry. It was found that the efficiency of inhibition increased dramatically with increasing concentrations of the inhibitors, surpassing 93% efficiency. Adsorption analysis proved compliance with the Langmuir model, implying monomolecular layer formation on the metal surface. Electrochemical tests indicated that the inhibitors had a mixed type of influence on corrosion reactions, decreasing both oxidation and reduction processes. Computer modeling has stressed the critical role of molecule composition in adsorption processes (Alamiery et al., 2023). Metallic nano-complexes of the Schiff base type have demonstrated excellent efficacy as anti-corrosion inhibitors for mild steel within acidic environments. Electrochemical assessments showed a decrease in corrosion current density along with high charge transfer resistance. The molecular architecture, which provided multiple locations for adsorption, helped create a thick layer of protection. Adsorption processes exhibited behavior according to Langmuir isotherms, while surface analysis detected smoother surfaces with lower degradation rates. These results emphasize the benefits of combining the principles of nanotechnology and organic compounds as corrosion inhibitors (Melhi et al., 2022). Corrosion inhibition efficacy of nonanedihydrazide for mild steel in hydrochloric acid was studied via electrochemical and theoretical assessment. Experimental results identified inhibition efficacies greater than 97% in higher concentration levels.",
+      "page_end": 38
+    },
+    {
+      "page": 38,
+      "y": 93.12800598144531,
+      "x": 108.0199966430664,
+      "w": 418.29598236083984,
+      "kind": "body",
+      "text": "Adsorption experiments found that adsorption process follows Langmuir adsorption, indicating strong interaction in the monolayer form. Thermodynamics of the process proved its spontaneity, comprising physical and chemical interactions on the surface of the material. DFT analysis confirmed the theoretical findings, pointing out excellent electronic performance of the substance (Al Amiery et al., 2022). The effectiveness of the benzimidazole derivatives due to the presence of high nitrogen content in their molecular structure has been investigated extensively as corrosion inhibitors for mild steel in hydrochloric acid solution. It was discovered that corrosion rates were significantly decreased due to protective adsorbed films on steel through weight loss and electrochemical analysis. It was observed that the efficiency of corrosion inhibition increased with increasing concentration while it decreases when the temperature increases, which is typical of adsorption-based inhibitors. Polarization tests proved the mixed type nature of corrosion inhibition where anodic and cathodic reactions were controlled (Chakir et al., 2023). The study of corrosion inhibition efficiency of Schiff bases prepared from aromatic aldehydes and amines was undertaken for mild steel in hydrochloric acid solution. It was discovered that the inhibition efficiency exceeds 90% for high concentration cases. Molecular interactions and adsorption properties proved that these Schiff bases formed protective layers on the surface of steel with strong interactions due to the π electrons and heteroatoms. Adsorption process follows the Langmuir isotherm as monolayer coverage was detected experimentally and computationally (Mahdi et al., 2022). High efficacy and low impact on the environment made corrosion inhibitors for carbon steel in HCl solution become highly interesting objects. Inhibitors, which possess heteroatoms like nitrogen, sulfur, and oxygen, show a high level of adsorption on the metal surface; they form films that protect from corrosion by preventing contact between the metal and chloride ions. The electrochemical techniques, such as EIS and polarization, showed that most organic inhibitors function as mixed type, and therefore inhibit both the anodic process and the cathodic process (Chen et al., 2022). A comprehensive study of the effect of expired ampicillin on the corrosion rate of mild steel was carried out with various methods of research, including gravimetric analysis and electrochemical measurements. It was proven that the increase in inhibitor concentration leads to corrosion inhibition efficiencies of up to 95%. Electrochemical analysis proved that there is a mixed type of corrosion inhibition. The results obtained from the adsorption studies indicated the strong affinity of the inhibitor molecules towards the steel surface and followed the Langmuir adsorption isotherm, showing monolayer formation. The investigations carried out for surface morphology also proved that a thin protective film was formed on the surface, minimizing the surface irregularities and corrosive actions (Alamry et al., 2023).",
+      "page_end": 39
+    },
+    {
+      "page": 40,
+      "y": 72.67960357666016,
+      "x": 270.6499938964844,
+      "w": 94.25,
+      "kind": "chapter",
+      "text": "CHAPTER 3"
+    },
+    {
+      "page": 40,
+      "y": 110.23966217041016,
+      "x": 205.00999450683594,
+      "w": 225.4399871826172,
+      "kind": "chapter_title",
+      "text": "MATERIALS AND METHODS"
+    },
+    {
+      "page": 40,
+      "y": 149.64796447753906,
+      "x": 108.0199966430664,
+      "w": 418.38204193115234,
+      "kind": "body",
+      "text": "In this study, expired captopril will be taken as an anti-corrosion agent for mild steel. All the experimental procedures had been done at the University of Sialkot’s Department of Chemistry. The characterization of the sample, on the other hand, carried out at several institutions and facilities across the country.",
+      "page_end": 40
+    },
+    {
+      "page": 40,
+      "y": 242.55799865722656,
+      "x": 111.73999786376953,
+      "w": 175.3499984741211,
+      "kind": "heading",
+      "text": "3.1 Chemicals and Materials used"
+    },
+    {
+      "page": 40,
+      "y": 270.83001708984375,
+      "x": 129.74000549316406,
+      "w": 75.38999938964844,
+      "kind": "bullet",
+      "text": "• Acetic acid"
+    },
+    {
+      "page": 40,
+      "y": 292.30999755859375,
+      "x": 129.74000549316406,
+      "w": 92.06999206542969,
+      "kind": "bullet",
+      "text": "• Distilled water"
+    },
+    {
+      "page": 40,
+      "y": 313.90997314453125,
+      "x": 129.74000549316406,
+      "w": 61.34999084472656,
+      "kind": "bullet",
+      "text": "• Ethanol"
+    },
+    {
+      "page": 40,
+      "y": 335.510009765625,
+      "x": 129.74000549316406,
+      "w": 104.66999816894531,
+      "kind": "bullet",
+      "text": "• Expired captopril"
+    },
+    {
+      "page": 40,
+      "y": 356.989990234375,
+      "x": 129.74000549316406,
+      "w": 108.02999877929688,
+      "kind": "bullet",
+      "text": "• Hydrochloric acid"
+    },
+    {
+      "page": 40,
+      "y": 378.5899963378906,
+      "x": 129.74000549316406,
+      "w": 112.34999084472656,
+      "kind": "bullet",
+      "text": "• Mild steel coupons"
+    },
+    {
+      "page": 40,
+      "y": 400.2099914550781,
+      "x": 129.74000549316406,
+      "w": 120.02999877929688,
+      "kind": "bullet",
+      "text": "• Potassium carbonate"
+    },
+    {
+      "page": 40,
+      "y": 430.13800048828125,
+      "x": 108.0199966430664,
+      "w": 418.17598724365234,
+      "kind": "body",
+      "text": "Mild steel was purchased and its coupons were cut in cylindrical shape from the local market; expired captopril medicine was available at home, all other reagents such as hydrochloric acid, acetic acid, potassium carbonate, ethanol and distilled water were accessible at the University of Sialkot.",
+      "page_end": 40
+    },
+    {
+      "page": 40,
+      "y": 522.89794921875,
+      "x": 108.0199966430664,
+      "w": 104.06999969482422,
+      "kind": "heading",
+      "text": "3.2 Apparatus Used"
+    },
+    {
+      "page": 40,
+      "y": 551.2000122070312,
+      "x": 129.74000549316406,
+      "w": 122.30999755859375,
+      "kind": "bullet",
+      "text": "• Aluminum foil paper"
+    },
+    {
+      "page": 40,
+      "y": 572.7999877929688,
+      "x": 129.74000549316406,
+      "w": 59.66999816894531,
+      "kind": "bullet",
+      "text": "• Beakers"
+    },
+    {
+      "page": 40,
+      "y": 594.3999633789062,
+      "x": 129.74000549316406,
+      "w": 45.0,
+      "kind": "bullet",
+      "text": "• Cork"
+    },
+    {
+      "page": 40,
+      "y": 615.8800048828125,
+      "x": 129.74000549316406,
+      "w": 72.38999938964844,
+      "kind": "bullet",
+      "text": "• Desiccator"
+    },
+    {
+      "page": 40,
+      "y": 637.47998046875,
+      "x": 129.74000549316406,
+      "w": 141.62998962402344,
+      "kind": "bullet",
+      "text": "• Digital weighing balance"
+    },
+    {
+      "page": 40,
+      "y": 659.0800170898438,
+      "x": 129.74000549316406,
+      "w": 93.26998901367188,
+      "kind": "bullet",
+      "text": "• Electrical oven"
+    },
+    {
+      "page": 40,
+      "y": 680.5599975585938,
+      "x": 129.74000549316406,
+      "w": 71.30999755859375,
+      "kind": "bullet",
+      "text": "• Glass rods"
+    },
+    {
+      "page": 40,
+      "y": 702.1799926757812,
+      "x": 129.74000549316406,
+      "w": 65.30999755859375,
+      "kind": "bullet",
+      "text": "• Hot plate"
+    },
+    {
+      "page": 40,
+      "y": 723.7799682617188,
+      "x": 129.74000549316406,
+      "w": 97.94999694824219,
+      "kind": "bullet",
+      "text": "• Magnetic stirrer"
+    },
+    {
+      "page": 40,
+      "y": 745.260009765625,
+      "x": 129.74000549316406,
+      "w": 59.06999206542969,
+      "kind": "bullet",
+      "text": "• Pipettes"
+    },
+    {
+      "page": 41,
+      "y": 72.08001708984375,
+      "x": 129.74000549316406,
+      "w": 86.30999755859375,
+      "kind": "bullet",
+      "text": "• Thermometer"
+    },
+    {
+      "page": 41,
+      "y": 93.67999267578125,
+      "x": 129.74000549316406,
+      "w": 73.94999694824219,
+      "kind": "bullet",
+      "text": "• Water bath"
+    },
+    {
+      "page": 41,
+      "y": 123.60798645019531,
+      "x": 108.0199966430664,
+      "w": 68.4000015258789,
+      "kind": "heading",
+      "text": "3.3 Solutions"
+    },
+    {
+      "page": 41,
+      "y": 154.32801818847656,
+      "x": 108.0199966430664,
+      "w": 418.2119369506836,
+      "kind": "body",
+      "text": "All the solutions utilized were prepared using analytical grade chemicals in distilled water. The corrosive solution of 1M HCl was also prepared by diluting analytical grade 37% concentrated HCl with distilled water. Preparation of CO₂ and Bubbling into HCl solution Carbon-dioxide gas was produced by the addition of acetic acid into the potassium carbonate and was bubbled into the solution of HCl through a delivery tube.",
+      "page_end": 41
+    },
+    {
+      "page": 41,
+      "y": 538.515625,
+      "x": 224.3300018310547,
+      "w": 185.2699737548828,
+      "kind": "caption",
+      "text": "Fig 3.1: CO2 gas bubbled into HCl solution"
+    },
+    {
+      "page": 41,
+      "y": 565.7679443359375,
+      "x": 108.0199966430664,
+      "w": 115.70999908447266,
+      "kind": "heading",
+      "text": "3.4 Selected Inhibitor"
+    },
+    {
+      "page": 41,
+      "y": 596.3679809570312,
+      "x": 108.0199966430664,
+      "w": 418.3921127319336,
+      "kind": "body",
+      "text": "Expired captopril was used without purification, and a stock solution was prepared and stored in the refrigerator. To avoid photodegradation, the working solutions prepared",
+      "page_end": 41
+    },
+    {
+      "page": 42,
+      "y": 293.4556579589844,
+      "x": 268.25,
+      "w": 97.54998779296875,
+      "kind": "caption",
+      "text": "Fig 3.2: Drug Solution"
+    },
+    {
+      "page": 42,
+      "y": 320.6780090332031,
+      "x": 108.0199966430664,
+      "w": 127.3499984741211,
+      "kind": "heading",
+      "text": "3.5 Gravimetric Method"
+    },
+    {
+      "page": 42,
+      "y": 351.39801025390625,
+      "x": 108.0199966430664,
+      "w": 418.51998138427734,
+      "kind": "body",
+      "text": "Mild steel coupons (MSC) were cut in a rod shape with a surface area of 2.63 cm². Before testing, MSC were mechanically abraded by using emery paper of different grades to obtain a smooth surface. The coupons were afterward cleaned with acetone and rinsed with distilled water and air dried. The aggressive solution of 1 M HCl was obtained by diluting analytical grade conc. hydrochloric acid (37%) with distilled water. The needed inhibitor concentrations (0.46–3.22 mM) were obtained by dissolving the expired captopril drug in 1 M carbonated HCl. All the measurements were highly consistent, with uncertainties less than 5% (Fatima et al., 2019). At various concentrations of inhibitor Cleaned MSC were precisely weighed and immersed in a 1 M carbonated HCl solution for 6 hr. according to the American society for testing and materials (ASTM) designation G1-90, both in the absence and presence of multiple concentrations of inhibitors at temperature 298 K. After completing the immersion period, the specimens were taken out, the corrosion scales were carefully removed off by using the bristle brush, then MSC washed with distilled water and acetone, dried, and reweighed accurately. All experiments were conducted thrice, to ensure reliability, and then the average rate of corrosion was calculated. All the measurements were highly consistent, with uncertainties less than 5% (Fatima et al., 2019).",
+      "page_end": 42
+    },
+    {
+      "page": 43,
+      "y": 327.8956298828125,
+      "x": 162.02000427246094,
+      "w": 317.69093322753906,
+      "kind": "caption",
+      "text": "Fig 3.3: (a) MSC with inhibitor                            (b) MSC without inhibitor"
+    },
+    {
+      "page": 43,
+      "y": 345.15802001953125,
+      "x": 108.0199966430664,
+      "w": 128.31000518798828,
+      "kind": "subhead",
+      "text": "At various temperatures"
+    },
+    {
+      "page": 43,
+      "y": 375.8780212402344,
+      "x": 108.0199966430664,
+      "w": 418.28401947021484,
+      "kind": "body",
+      "text": "Cleaned MSC were precisely weighed and immersed in a 1 M carbonated HCl solution for 3 hr. according to the ASTM protocol G-31, both with (1.84mM) and without (0mM) concentration of inhibitor at various temperatures 298, 208, 318 and 328 K. After completing the suspension period, the specimens were taken out, the corrosion scales were carefully removed off by using the soft brush, then MSC washed with distilled water and acetone, dried, and reweighed accurately. The rate of corrosion (k), surface coverage (θ), and inhibition efficiency (IE%), were calculated using typical equations. Temperature related studies were conducted to evaluate activation parameters and adsorption performance (Fatima et al., 2019).",
+      "page_end": 43
+    },
+    {
+      "page": 43,
+      "y": 572.2479858398438,
+      "x": 108.0199966430664,
+      "w": 217.4900131225586,
+      "kind": "heading",
+      "text": "3.6 Surface Morphology (SEM and EDX)"
+    },
+    {
+      "page": 43,
+      "y": 602.8479614257812,
+      "x": 108.0199966430664,
+      "w": 418.3919906616211,
+      "kind": "body",
+      "text": "To examine the surface morphology and features and to evaluate the extent of corrosion SEM analysis was executed. MSC were prepared following the same procedure as per the gravimetric method, and immersed in carbonated HCl both with inhibitor (highest concentration) and without inhibitor at 298k. Afterward, MSC were taken out and washed and cleaned with distilled water, dried and examined by SEM. The analysis was performed on an FEI NOVA SEM-450 instrument operating at 5 kV acceleration voltage. Moreover, energy-dispersive X-ray (EDX) spectroscopy was performed together with SEM to determine the elemental composition of the mild steel surface without and with inhibitors (Fatima et al., 2019).",
+      "page_end": 44
+    },
+    {
+      "page": 44,
+      "y": 123.84797668457031,
+      "x": 108.0199966430664,
+      "w": 144.0300064086914,
+      "kind": "heading",
+      "text": "3.7 Electrochemical Studies"
+    },
+    {
+      "page": 44,
+      "y": 154.56800842285156,
+      "x": 108.0199966430664,
+      "w": 418.4420394897461,
+      "kind": "body",
+      "text": "An instrument called the Reference 600 Gamry potentiostat was used to investigate mild steel's electrochemical properties in 1M HCl. Three electrodes (working, SCE reference, and graphite counter) were used in the study at 298K: a mild steel cylindrical containing a cylindrical mild steel working electrode (Dia= 0.65 cm) (A=1.32 cm²surface area), a Graphite as a counter electrode, and a Calomel reference electrode. As a minimum, the system was allowed to stabilize for 30-45 minutes before each measurement, during which the working electrode in the corrosive media was monitored for its open circuit potential. In order to generate Potentiodynamic polarisation (PDP) curves, the potential of the working electrode potential between -250 mV and +250 mV (relative to OCP) at a scan rate of 0.17 mVs⁻¹. Electrochemical impedance spectroscopy (EIS) was performed with a sinusoidal excitation AC voltage of ± 10 mV vs OCP, and the responses were analyzed over a frequency range of 0.2 Hz to 100 kHz, with ten points per decade. To ensure result reproducibility, all experiments were repeated three times.",
+      "page_end": 44
+    },
+    {
+      "page": 44,
+      "y": 495.0580139160156,
+      "x": 108.0199966430664,
+      "w": 138.75000762939453,
+      "kind": "heading",
+      "text": "3.8 Computational Studies"
+    },
+    {
+      "page": 44,
+      "y": 525.7779541015625,
+      "x": 108.0199966430664,
+      "w": 418.49605560302734,
+      "kind": "body",
+      "text": "The theoretical investigations were executed using DFT procedure, the 6-311G basis set through the Gaussian 09 software. Structures of the drug was optimized, and its electronic features were analyzed precisely and low-cost. Optimized geometry of the molecule was represented as exact energy minima by conducting vibrational frequency research. If the detected vibrational frequency was positive, revealing that the optimized geometry resembles to actual energy minima on the surface of potential energy instead of transition state. To find the quantum chemical boundaries related to corrosion protection, multiple geometries and electronic molecules were optimized. These parameters consisted the energies of both the lowest unoccupied molecular orbitals (LUMO) and the highest occupied molecular orbitals (HOMO), ionization potential (I), the electron affinity (A), softness, chemical hardness (η), electronegativity (χ), and the fraction of electron transfer (∆N). The energies of HOMO and LUMO of the molecular orbitals were used to find the ionization potential and electron affinity of the molecule, using Koopmans’ theorem, where 𝐴= −𝐸LUMO and 𝐼= −𝐸HOMO. The electronegativity (𝜒) was assessed from the average of the HOMO and LUMO energies, 2 (𝐸HOMO + 𝐸LUMO)}. The chemical hardness (𝜂) was calculated from the energy gap of HOMO and LUMO orbitals using 𝜂= softness (𝜎) was attained as the reciprocal of chemical hardness, 𝜎= 1/𝜂.According to the Pearson’s method, Equation (1) was employed to evaluate the electron transfer occurring between the surface of mild steel and the inhibitor.",
+      "page_end": 45
+    },
+    {
+      "page": 45,
+      "y": 262.7419738769531,
+      "x": 176.05999755859375,
+      "w": 120.93002319335938,
+      "kind": "equation",
+      "text": "Δ𝑁=𝜒(𝐹𝑒) + 𝜒(𝑖𝑛ℎ)"
+    },
+    {
+      "page": 45,
+      "y": 262.7419738769531,
+      "x": 207.88999938964844,
+      "w": 318.2899932861328,
+      "kind": "equation",
+      "text": "2(𝜂(𝐹𝑒) + 𝜂(𝑖𝑛ℎ)) =  𝜑 + 𝜒 (𝑖𝑛ℎ)2𝜂(𝑖𝑛ℎ)                                        (3.1)"
+    },
+    {
+      "page": 45,
+      "y": 302.1980285644531,
+      "x": 108.0199966430664,
+      "w": 418.25411224365234,
+      "kind": "body",
+      "text": "Where χinh and χFe are absolute electronegativity of inhibitor and iron surface respectively, ηinh and ηFe are absolute hardness for inhibitor molecules and for Fe surface respectively. As per the Pearson scale of electronegativity, the theoretical value for χFe is 7eV and ηFe is 0. According to the Pearson’s electronegativity scale, the theoretical chemical hardness (𝜂Fe) and electronegativity (𝜒Fe) values for iron are 0 and 7 eV respectively. To estimate the Fukui indices, the natural bond orbital (NBO) examination was also executed in gas phase for the, cationic, anionic, and neutral forms of the inhibitor (Fatima et al., 2019).",
+      "page_end": 45
+    },
+    {
+      "page": 46,
+      "y": 72.67960357666016,
+      "x": 270.6499938964844,
+      "w": 94.25,
+      "kind": "chapter",
+      "text": "CHAPTER 4"
+    },
+    {
+      "page": 46,
+      "y": 110.23966217041016,
+      "x": 204.64999389648438,
+      "w": 226.27999877929688,
+      "kind": "chapter_title",
+      "text": "RESULTS AND DISCUSSIONS"
+    },
+    {
+      "page": 46,
+      "y": 149.64796447753906,
+      "x": 108.0199966430664,
+      "w": 161.67000579833984,
+      "kind": "heading",
+      "text": "4.1 Weight Loss measurements"
+    },
+    {
+      "page": 46,
+      "y": 180.3679962158203,
+      "x": 108.0199966430664,
+      "w": 418.1999740600586,
+      "kind": "body",
+      "text": "All experiments were conducted thrice, to ensure reliability, and then the average rate of corrosion (k) was calculated in mg cm-2 h-1 units by using the following equation: 𝑘= ∆𝑊",
+      "page_end": 46
+    },
+    {
+      "page": 46,
+      "y": 229.5979766845703,
+      "x": 263.80999755859375,
+      "w": 256.3699951171875,
+      "kind": "equation",
+      "text": "𝑠 × 𝑡                                                               (4.1)"
+    },
+    {
+      "page": 46,
+      "y": 266.1980285644531,
+      "x": 108.0199966430664,
+      "w": 418.4099349975586,
+      "kind": "body",
+      "text": "Where t, ∆W, and s is immersion time, average weight loss, and total area of the coupon respectively. To calculate percent inhibition efficiency (𝜂%) and the degree of surface coverage (𝜃) following equations were used:",
+      "page_end": 46
+    },
+    {
+      "page": 46,
+      "y": 350.4620056152344,
+      "x": 265.010009765625,
+      "w": 214.489990234375,
+      "kind": "equation",
+      "text": "𝑊ᵒ] × 100                                            (4.2)"
+    },
+    {
+      "page": 46,
+      "y": 410.1929016113281,
+      "x": 108.0199966430664,
+      "w": 174.02050018310547,
+      "kind": "body",
+      "text": "𝜃= 𝑊ᵒ−𝑊𝑖"
+    },
+    {
+      "page": 46,
+      "y": 421.0419921875,
+      "x": 251.4499969482422,
+      "w": 230.9300079345703,
+      "kind": "equation",
+      "text": "𝑊ᵒ                                                                (4.3)"
+    },
+    {
+      "page": 46,
+      "y": 444.94635009765625,
+      "x": 108.0199966430664,
+      "w": 418.3559799194336,
+      "kind": "body",
+      "text": "Wi and W○, represent the weight loss in grams of mild steel with and without inhibitor, According to the data, inhibition efficiency and surface coverage are directly correlated with inhibitor concentration and corrosion rate. There is a specific order of inhibition efficiency, with MSC7 exhibiting the highest efficiency, followed by MSC6, MSC5 and so on, showing that the concentration of inhibitors plays a significant role in enhancing inhibition efficiency. Accordingly, MSC7 achieved a maximum inhibitory efficiency of 86%, suggesting that higher concentrations of inhibitor reduce corrosion on mild steel surfaces more effectively. On the other hand, the corrosion rate decreases with increasing inhibitor concentration, with the highest rate observed without inhibitors. The accumulation of molecules on the metal surface creates a thicker protective layer, improving surface coverage at higher concentration.",
+      "page_end": 46
+    },
+    {
+      "page": 47,
+      "y": 72.50564575195312,
+      "x": 114.62000274658203,
+      "w": 404.19676971435547,
+      "kind": "caption",
+      "text": "Table 4.1: Weight loss and Inhibition Efficiency of Mild Steel in Carbonated HCl with varying"
+    },
+    {
+      "page": 47,
+      "y": 206.52796936035156,
+      "x": 107.18000030517578,
+      "w": 400.04000091552734,
+      "kind": "body",
+      "text": "MSC1 0.46 0.07 0.00317 6 0.38 1.21 38 MSC2 0.92 0.01 0.00167 6 0.44 2.09 44 MSC3 1.38 0.04 0.00113 6 0.61 2.26 61 MSC4 1.84 0.02 0.000462 6 0.73 2.52 73 MSC5 2.3 0.05 0.000348 6 0.77 2.98 77 MSC6 2.76 0.03 0.000242 6 0.83 3.32 83 MSC7 3.22 0.06 0.000195 6 0.86 3.74 86",
+      "page_end": 47
+    },
+    {
+      "page": 47,
+      "y": 427.01800537109375,
+      "x": 108.0199966430664,
+      "w": 132.75000762939453,
+      "kind": "heading",
+      "text": "4.2 Adsorption Behavior:"
+    },
+    {
+      "page": 47,
+      "y": 457.7380065917969,
+      "x": 108.0199966430664,
+      "w": 418.51998138427734,
+      "kind": "body",
+      "text": "The main interaction between inhibitor particles and the surface of mild steel happens through the process of adsorption. The several factors elucidate the effectiveness of this method, together with the expired captopril’s molecular structure, the surface charge features of the, the electrolyte's nature, the metal substrate, and the ability of inhibitor molecules to pack efficiently at the metal/solution interface. The analysis of the experimental results was conducted by following the Langmuir adsorption model in order to find how inhibitor particles adsorb in carbonated 1M HCl medium. The adsorption equilibrium constant (Kads) was found graphically from the linear plot of (C/θ) against (C), according to Langmuir equation:",
+      "page_end": 47
+    },
+    {
+      "page": 47,
+      "y": 664.0719604492188,
+      "x": 200.3300018310547,
+      "w": 234.0500030517578,
+      "kind": "equation",
+      "text": "𝐶𝜃=1𝐾𝑎𝑑𝑠+ 𝐶                                                  (4.4)"
+    },
+    {
+      "page": 47,
+      "y": 708.1079711914062,
+      "x": 108.0199966430664,
+      "w": 418.50801849365234,
+      "kind": "body",
+      "text": "This Langmuir equation signifies the inhibitor concentration (C) along with the surface coverage and constant of the adsorption equilibrium (Kads).",
+      "page_end": 47
+    },
+    {
+      "page": 48,
+      "y": 72.48799133300781,
+      "x": 108.0199966430664,
+      "w": 418.4300765991211,
+      "kind": "body",
+      "text": "A linear correlation attained with slope readings reaches to unity and a high correlation factor (R² + 1) shows that expired captopril binds on the surface of mild steel, obeying the Langmuir adsorption isotherm. This offers unimolecular layer adsorption without the lateral interaction between the adsorbed entities. The extent of Kads replaces the binding strength between the inhibitor molecules and the mild steel surface. Higher value of Kads specifies stronger adsorption and greater inhibition performance. Gibbs free energy of adsorption (ΔG ads) was calculated by using the following relation:",
+      "page_end": 48
+    },
+    {
+      "page": 48,
+      "y": 268.1180114746094,
+      "x": 207.64999389648438,
+      "w": 219.17001342773438,
+      "kind": "equation",
+      "text": "ΔG ads = −RTln(55.5Kads)                  (4.5)"
+    },
+    {
+      "page": 48,
+      "y": 298.8379821777344,
+      "x": 108.0199966430664,
+      "w": 418.3199691772461,
+      "kind": "body",
+      "text": "Where (T) is the absolute temperature (298 K), (R) is the universal gas constant (8.314 J mol⁻¹ K⁻¹), and 55.5 is the concentration of water (M) in the solution. Relieving the experimental Kads value (0.9803) into the above equation gives:",
+      "page_end": 48
+    },
+    {
+      "page": 48,
+      "y": 380.9179992675781,
+      "x": 215.80999755859375,
+      "w": 202.82000732421875,
+      "kind": "equation",
+      "text": "ΔG ads = −9.90kJmol−1                  (4.6)"
+    },
+    {
+      "page": 48,
+      "y": 411.65802001953125,
+      "x": 108.0199966430664,
+      "w": 418.3559799194336,
+      "kind": "body",
+      "text": "Negative value of ΔG ads shows that the adsorption process of expired captopril on the surface of mild steel in the presence of carbonated HCl is spontaneous. The relatively small scale (less negative value than −20 kJ mol⁻¹) proposes that adsorption is mainly physical in nature, administered mainly by the electrostatic interactions among the protonated inhibitor particles and the charged surface of metal.",
+      "page_end": 48
+    },
+    {
+      "page": 49,
+      "y": 361.2556457519531,
+      "x": 115.81999969482422,
+      "w": 401.8859329223633,
+      "kind": "caption",
+      "text": "Fig 4.1: Langmuir adsorption isotherm showing inhibition efficiency with increasing inhibitor"
+    },
+    {
+      "page": 49,
+      "y": 694.5455932617188,
+      "x": 136.94000244140625,
+      "w": 359.8109436035156,
+      "kind": "caption",
+      "text": "Fig 4.2: Langmuir adsorption isotherm for adsorption of inhibitor on metal surface."
+    },
+    {
+      "page": 50,
+      "y": 72.50564575195312,
+      "x": 117.73999786376953,
+      "w": 397.9618453979492,
+      "kind": "caption",
+      "text": "Table 4.2: Weight loss and Inhibition Efficiency of Mild Steel in Carbonated HCl at different"
+    },
+    {
+      "page": 50,
+      "y": 197.42337036132812,
+      "x": 99.38400268554688,
+      "w": 416.2359924316406,
+      "kind": "body",
+      "text": "MS-1 298 0 0.07 2.63 0.0036 −5.624 0.003355 MS-2 298 1.84 0.01 2.63 0.0012 −6.725 0.003355 73 MS-3 308 0 0.04 2.63 0.0050 −5.298 0.003246 MS-4 308 1.84 0.02 2.63 0.0025 −5.991 0.003246 50 MS-5 318 0 0.05 2.63 0.0063 −5.067 0.003144 MS-6 318 1.84 0.03 2.63 0.0038 −5.573 0.003144 39 MS-7 328 0 0.06 2.63 0.0076 −4.878 0.003048 MS-8 328 1.84 0.04 2.63 0.0050 −5.298 0.003048 30",
+      "page_end": 50
+    },
+    {
+      "page": 50,
+      "y": 435.1780090332031,
+      "x": 108.0199966430664,
+      "w": 113.38201141357422,
+      "kind": "subhead",
+      "text": "Effect of temperature"
+    },
+    {
+      "page": 50,
+      "y": 465.89801025390625,
+      "x": 108.0199966430664,
+      "w": 418.38008880615234,
+      "kind": "body",
+      "text": "To assess the effect of temperature on the inhibition efficiency of the inhibitor molecule, gravimetric analysis was conducted within the temperature range of 298 to 328 K by keeping the constant concentration of inhibitor. The data compiled in Table 2 show that the corrosion rate rises with rising in temperature in both blank and inhibitor containing solutions. Moreover, a noticeable decrease in inhibition efficiency at higher temperatures was also observed, indicating reduced inhibitor performance at elevated temperature conditions. The Arrhenius values for the medium containing 1.84 mM drug concentration provided a slope of –9767.27. By using the Arrhenius equation, the activation energy",
+      "page_end": 50
+    },
+    {
+      "page": 50,
+      "y": 696.947998046875,
+      "x": 225.64999389648438,
+      "w": 219.17001342773438,
+      "kind": "equation",
+      "text": "k = Ae^(-Ea/RT)                                     (4.7)"
+    },
+    {
+      "page": 51,
+      "y": 72.72798156738281,
+      "x": 108.0199966430664,
+      "w": 415.59200286865234,
+      "kind": "body",
+      "text": "where k is the rate constant, Ea=activation energy, 𝐴 is the frequency factor (preexponential factor), 𝑅is gas constant, and 𝑇is the absolute temperature in kelvin. From this slope, the activation energy was determined as",
+      "page_end": 51
+    },
+    {
+      "page": 51,
+      "y": 148.68800354003906,
+      "x": 185.08999633789062,
+      "w": 264.12200927734375,
+      "kind": "equation",
+      "text": "𝑬𝒂= −(slope) × 𝑹= 𝟖𝟏. 𝟐 kJ/mol.                   (4.8)"
+    },
+    {
+      "page": 51,
+      "y": 179.7680206298828,
+      "x": 108.0199966430664,
+      "w": 418.5079574584961,
+      "kind": "body",
+      "text": "This directs that the inhibitor efficiently retards the process of corrosion without changing the underlying process. The reduction in corrosion rate is principally due to adsorption of inhibitor molecules on the surface of steel, creating a compacted protective film that blocks functional corrosion sites. This advises that inhibition is mainly administered by physio-adsorption, where the inhibitor cooperates electrostatically with the surface of metal, defeating both cathodic hydrogen generation and anodic iron suspension. This result approves that inhibitor molecules efficiently lessen corrosion by surface coverage instead of altering the reaction",
+      "page_end": 51
+    },
+    {
+      "page": 51,
+      "y": 676.0656127929688,
+      "x": 108.5,
+      "w": 416.54718017578125,
+      "kind": "caption",
+      "text": "Figure 4.3:  The Arrhenius plot presenting temperature dependency of corrosion rate in 1.84 mM"
+    },
+    {
+      "page": 52,
+      "y": 72.48799133300781,
+      "x": 108.0199966430664,
+      "w": 149.90999603271484,
+      "kind": "heading",
+      "text": "4.3 Electrochemical Analysis"
+    },
+    {
+      "page": 52,
+      "y": 103.20796203613281,
+      "x": 108.0199966430664,
+      "w": 418.16390228271484,
+      "kind": "body",
+      "text": "Electrochemical studies were conducted to assess the corrosion inhibition efficacy of expired captopril for mild steel in carbonated 1 M HCl medium. The methods employed involved, Potentiodynamic Polarization (PDP), Open Circuit Potential (OCP), and Electrochemical Impedance Spectroscopy (EIS). These procedures provide corresponding information concerning thermodynamic stability, corrosion degradation kinetics, and metal-drug interfacial behavior.",
+      "page_end": 52
+    },
+    {
+      "page": 52,
+      "y": 237.39796447753906,
+      "x": 108.0199966430664,
+      "w": 236.0899887084961,
+      "kind": "heading",
+      "text": "4.3.1 Open Circuit Potential technique (OCP)"
+    },
+    {
+      "page": 52,
+      "y": 268.1180114746094,
+      "x": 108.0199966430664,
+      "w": 418.1159896850586,
+      "kind": "body",
+      "text": "The open circuit potential (OCP) of mild steel in carbonated 1 M HCl solution was measured without and with different concentrations of expired captopril. The results are shown in Figures. 4.4-,4.6.",
+      "page_end": 52
+    },
+    {
+      "page": 52,
+      "y": 528.7955932617188,
+      "x": 196.25,
+      "w": 241.45999145507812,
+      "kind": "caption",
+      "text": "Figure 4.4: OCP analysis of mild steel without inhibitor."
+    },
+    {
+      "page": 52,
+      "y": 751.9255981445312,
+      "x": 167.5399932861328,
+      "w": 298.96998596191406,
+      "kind": "caption",
+      "text": "Figure 4.5: OCP analysis of mild steel at 1.38mM drug concentration."
+    },
+    {
+      "page": 53,
+      "y": 266.8156433105469,
+      "x": 167.5399932861328,
+      "w": 298.96998596191406,
+      "kind": "caption",
+      "text": "Figure 4.6: OCP analysis of mild steel at 3.22mM drug concentration."
+    },
+    {
+      "page": 53,
+      "y": 294.0379943847656,
+      "x": 108.0199966430664,
+      "w": 418.3441390991211,
+      "kind": "body",
+      "text": "The positive replacement in potential shows that the inhibitor particles deposited on the surface of mild steel, partly blocking and cathodic hydrogen evolution and anodic dissolution reactions. The net shift in Ecorr was below 85 mV related to the blank, validating that expired captopril performs as a dual action inhibitor, affecting both cathodic and anodic reactions without varying the inclusive corrosion process. Furthermore, the extent of OCP shift enhanced with the inhibitor concentration, demonstrating increased surface coverage and a deeper protective film at the higher concentrations of inhibitor.",
+      "page_end": 53
+    },
+    {
+      "page": 53,
+      "y": 469.6356201171875,
+      "x": 128.4199981689453,
+      "w": 380.42442321777344,
+      "kind": "caption",
+      "text": "Table 4.3: OCP parameters for mild steel in carbonated acidic medium without and with"
+    },
+    {
+      "page": 53,
+      "y": 680.8479614257812,
+      "x": 108.0199966430664,
+      "w": 418.2000961303711,
+      "kind": "body",
+      "text": "In the absence of inhibitor, the OCP equilibrated at −510 mV, demonstrating active dissolution in low pH environment of mild steel. On the addition of inhibitor, the OCP moved positively, at the concentration of 1.38 mM equilibrated at −492 mV and, at the concentration of 3.22mM equilibrated at −483 mV.",
+      "page_end": 53
+    },
+    {
+      "page": 54,
+      "y": 72.48799133300781,
+      "x": 108.0199966430664,
+      "w": 259.7300033569336,
+      "kind": "heading",
+      "text": "4.3.2 Potentiodynamic polarization (PDP) analysis"
+    },
+    {
+      "page": 54,
+      "y": 103.20796203613281,
+      "x": 108.0199966430664,
+      "w": 418.21199798583984,
+      "kind": "body",
+      "text": "Tafel polarization plots for metal mild steel without and with different concentrations of inhibitor is shown in Figures. Ecorr shifted positively with increasing concentration, confirming that the inhibitor primarily blocks anodic sites but also affects the cathodic The cathodic (βc) and anodic (βa) angles changed to some extent, showing that the inhibitor slows down the both reactions but then not change the fundamental process. The rise in Ecorr in the presence of inhibitor was not as much of than 85 mV comparative to the solution without inhibitor. This advises that the expired captopril perform as a both anodic - cathodic type inhibitor, directing both: Cathodic hydrogen generation",
+      "page_end": 54
+    },
+    {
+      "page": 54,
+      "y": 337.3819885253906,
+      "x": 214.3699951171875,
+      "w": 205.85000610351562,
+      "kind": "equation",
+      "text": "2𝐻+ + 2𝑒−→𝐻2                               (4.9)"
+    },
+    {
+      "page": 54,
+      "y": 371.3179931640625,
+      "x": 108.0199966430664,
+      "w": 108.98999786376953,
+      "kind": "body",
+      "text": "Anodic iron oxidation"
+    },
+    {
+      "page": 54,
+      "y": 399.3219909667969,
+      "x": 214.72999572753906,
+      "w": 205.12998962402344,
+      "kind": "equation",
+      "text": "𝐹𝑒→𝐹𝑒2+ + 2𝑒−                              (4.10)"
+    },
+    {
+      "page": 54,
+      "y": 433.25799560546875,
+      "x": 108.0199966430664,
+      "w": 418.15206146240234,
+      "kind": "body",
+      "text": "The inhibitor accumulated at the interface of metal and forms a protective film that efficiently decreases the dissolution of metal and hydrogen generation, with excellent inhibition efficiency greater than 80%. Inhibition efficiency was calculated by using",
+      "page_end": 54
+    },
+    {
+      "page": 54,
+      "y": 535.9779663085938,
+      "x": 274.489990234375,
+      "w": 201.17001342773438,
+      "kind": "equation",
+      "text": "𝐢𝐜𝐨𝐫𝐫 𝐛× 𝟏𝟎𝟎                                  (4.11)"
+    },
+    {
+      "page": 54,
+      "y": 574.887939453125,
+      "x": 108.0199966430664,
+      "w": 418.16402435302734,
+      "kind": "body",
+      "text": "The significant decrease in the values of Icorr confirm durable adsorption of inhibitor molecules on the surface of steel. Both the anodic and cathodic values from Tafel plot changed a little in the occurrence of inhibitor, representing that the inhibitor particles lessen the active surface area, the corrosion process remains unaffected and the inhibitor molecules chiefly blocks active functional sites rather than changing reaction paths.",
+      "page_end": 54
+    },
+    {
+      "page": 55,
+      "y": 263.9356384277344,
+      "x": 204.41000366210938,
+      "w": 225.25997924804688,
+      "kind": "caption",
+      "text": "Figure 4.7: Tafel plot of mild steel without inhibitor."
+    },
+    {
+      "page": 55,
+      "y": 485.1156311035156,
+      "x": 175.94000244140625,
+      "w": 302.4499816894531,
+      "kind": "caption",
+      "text": "Figure 4.8: Tafel plot of mild steel at 1.38mM inhibitor concentration."
+    },
+    {
+      "page": 55,
+      "y": 701.8679809570312,
+      "x": 175.94000244140625,
+      "w": 300.55999755859375,
+      "kind": "caption",
+      "text": "Figure 4.9: Tafel plot of mild steel at 3.22mM inhibitor concentration."
+    },
+    {
+      "page": 56,
+      "y": 72.48799133300781,
+      "x": 108.0199966430664,
+      "w": 418.2120590209961,
+      "kind": "body",
+      "text": "So, inhibitor (expired captopril) creates an adsorbed defensive layer that efficiently decreases metal degradation and hydrogen generation, with excellent corrosion resistance (>80%). Electrochemical parameters such as (Icorr), (Ecorr), Cathodic Tafel curve (βc), Anodic Tafel curve (βa), Inhibition efficiency (η%) were calculated and summarized in Table",
+      "page_end": 56
+    },
+    {
+      "page": 56,
+      "y": 216.74563598632812,
+      "x": 111.5,
+      "w": 410.59307861328125,
+      "kind": "caption",
+      "text": "Table 4.4: Potentiodynamic polarization parameters for mild steel in carbonated acidic medium"
+    },
+    {
+      "page": 56,
+      "y": 341.3179931640625,
+      "x": 396.07000732421875,
+      "w": 84.75,
+      "kind": "heading",
+      "text": "115.8 0"
+    },
+    {
+      "page": 56,
+      "y": 383.218017578125,
+      "x": 149.17999267578125,
+      "w": 217.25,
+      "kind": "heading",
+      "text": "1.38 57 114 51.7 −485"
+    },
+    {
+      "page": 56,
+      "y": 383.218017578125,
+      "x": 396.07000732421875,
+      "w": 95.19000244140625,
+      "kind": "heading",
+      "text": "17.36 85.01"
+    },
+    {
+      "page": 56,
+      "y": 425.0979919433594,
+      "x": 149.17999267578125,
+      "w": 217.25,
+      "kind": "heading",
+      "text": "3.22 54 98 52.8 −468"
+    },
+    {
+      "page": 56,
+      "y": 425.0979919433594,
+      "x": 396.07000732421875,
+      "w": 95.19000244140625,
+      "kind": "heading",
+      "text": "17.73 84.70"
+    },
+    {
+      "page": 56,
+      "y": 469.01800537109375,
+      "x": 108.0199966430664,
+      "w": 418.25997161865234,
+      "kind": "body",
+      "text": "Corrosion current density (Icorr) of solution without inhibitor was very high (345 µA), representing rapid degradation of mild steel. By adding inhibitor molecules at the concentration of 1.38mM and 3.32mM, Icorr lessened considerably to 51.7 µA and 52.8 µA respectively, conforming to the inhibition efficiencies of 85.01% and 84.70%, respectively. The small decrease in the efficiency at 3.32 mM proposes that neargreatest surface exposure was already attained at 1.38 mM.",
+      "page_end": 56
+    },
+    {
+      "page": 56,
+      "y": 603.2080078125,
+      "x": 108.0199966430664,
+      "w": 273.77001190185547,
+      "kind": "heading",
+      "text": "4.3.3 Electrochemical Impedance Spectroscopy (EIS)"
+    },
+    {
+      "page": 56,
+      "y": 633.927978515625,
+      "x": 108.0199966430664,
+      "w": 418.12801361083984,
+      "kind": "body",
+      "text": "The Nyquist plots of mild steel in the absence and presence of inhibitor solutions are shown in Fig. 4.3. The conforming charge transfer resistance (Rct) values are summarized in Table 4.3. The solution without inhibitor shows a little depressed arc, demonstrating rapid corrosion kinetics. On the addition of inhibitor, the diameter of semicircle increased substantially, demonstrating higher Rct and creation of a protective layer. The rise in Rct value for Cap (B) and Cap (C) shows that the inhibitor retards the charge transfer mechanism between the corrosive medium and the mild steel.",
+      "page_end": 57
+    },
+    {
+      "page": 57,
+      "y": 123.84797668457031,
+      "x": 108.0199966430664,
+      "w": 387.4399948120117,
+      "kind": "body",
+      "text": "From EIS measurements inhibition efficiency was calculated by using equation:"
+    },
+    {
+      "page": 57,
+      "y": 164.7680206298828,
+      "x": 268.6099853515625,
+      "w": 205.61001586914062,
+      "kind": "equation",
+      "text": "𝒊× 𝟏𝟎𝟎                                          (4.12)"
+    },
+    {
+      "page": 57,
+      "y": 204.74563598632812,
+      "x": 130.94000244140625,
+      "w": 375.4842529296875,
+      "kind": "caption",
+      "text": "Table 4.5: EIS parameters for mild steel in carbonated acidic medium with and without"
+    },
+    {
+      "page": 57,
+      "y": 627.5679931640625,
+      "x": 196.25,
+      "w": 241.97000122070312,
+      "kind": "caption",
+      "text": "Figure 4.10: Nyquist plot of mild steel without inhibitor."
+    },
+    {
+      "page": 58,
+      "y": 264.8956604003906,
+      "x": 158.89999389648438,
+      "w": 316.1300048828125,
+      "kind": "caption",
+      "text": "Figure 4.11: Nyquist plot of mild steel at 1.38mM inhibitor concentration."
+    },
+    {
+      "page": 58,
+      "y": 484.8756408691406,
+      "x": 158.89999389648438,
+      "w": 316.1300048828125,
+      "kind": "caption",
+      "text": "Figure 4.12: Nyquist plot of mild steel at 3.22mM inhibitor concentration."
+    },
+    {
+      "page": 58,
+      "y": 512.0979614257812,
+      "x": 108.0199966430664,
+      "w": 418.1880111694336,
+      "kind": "body",
+      "text": "EIS outcomes are reliable with the data of PDP and approves the creation of a condensed adsorbed film that obstructs both cathodic and anodic reactions.",
+      "page_end": 58
+    },
+    {
+      "page": 58,
+      "y": 563.6079711914062,
+      "x": 108.0199966430664,
+      "w": 112.70999908447266,
+      "kind": "heading",
+      "text": "4.3.4 Bode Plot Study"
+    },
+    {
+      "page": 58,
+      "y": 594.2080078125,
+      "x": 108.0199966430664,
+      "w": 418.2120590209961,
+      "kind": "body",
+      "text": "In electrical engineering and control systems, bode plots show how a system responds to different frequencies. Signal processing, electronics, and electrochemistry are particularly susceptible to it. The bode plots in Figures. 4.4 show enhanced impedance modulus (|Z|) with inhibitor at low frequencies. The values of phase angle also increased, representing more charge storing behavior and an even protective film. The existence of only time constant indicates that corrosion is primarily handled by charge transfer, through insignificant diffusion restrictions.",
+      "page_end": 58
+    },
+    {
+      "page": 59,
+      "y": 265.0156555175781,
+      "x": 202.1300048828125,
+      "w": 229.81997680664062,
+      "kind": "caption",
+      "text": "Figure 4.13: Bode plot of mild steel without inhibitor."
+    },
+    {
+      "page": 59,
+      "y": 495.1956481933594,
+      "x": 164.66000366210938,
+      "w": 304.6099853515625,
+      "kind": "caption",
+      "text": "Figure 4.14: Bode plot of mild steel at 1.38mM inhibitor concentration."
+    },
+    {
+      "page": 59,
+      "y": 718.2056274414062,
+      "x": 164.66000366210938,
+      "w": 304.6099853515625,
+      "kind": "caption",
+      "text": "Figure 4.15: Bode plot of mild steel at 3.22mM inhibitor concentration."
+    },
+    {
+      "page": 60,
+      "y": 72.48799133300781,
+      "x": 108.0199966430664,
+      "w": 418.3680648803711,
+      "kind": "body",
+      "text": "These observations approve that expired captopril creates a strong adsorbed film on the surface of mild steel, enhancing corrosion resistivity and steadying the interface. The rise in phase angle and impedance is constant with the EIS (Rct) and PDP (Icorr) results, revealing that the inhibitor efficiently defends the metal.",
+      "page_end": 60
+    },
+    {
+      "page": 60,
+      "y": 165.2480010986328,
+      "x": 108.0199966430664,
+      "w": 156.74999237060547,
+      "kind": "heading",
+      "text": "4.3.5 Mechanism of Inhibition"
+    },
+    {
+      "page": 60,
+      "y": 195.9679718017578,
+      "x": 108.0199966430664,
+      "w": 418.35591888427734,
+      "kind": "body",
+      "text": "The inhibition efficacy by expired captopril is qualified to heteroatoms such as nitrogen, oxygen, and sulphur etc., synchronize with iron d-orbitals, Thiol group, strong adsorption to surface of steel and electron donating system, increases interaction with the surface of metal. In mechanism protonated captopril interacts via electrostatic interaction with the negatively charged surface of metal, in acidic solution; ensuing in formation and adsorption of a protective layer. This adsorbed layer acts as a fence, restraining access of destructive species to the mild steel and overpowering both cathodic and anodic corrosion mechanism.",
+      "page_end": 60
+    },
+    {
+      "page": 60,
+      "y": 371.5580139160156,
+      "x": 108.0199966430664,
+      "w": 198.05001068115234,
+      "kind": "heading",
+      "text": "4.3.6 Overall Electrochemical analysis"
+    },
+    {
+      "page": 60,
+      "y": 402.2980041503906,
+      "x": 108.0199966430664,
+      "w": 418.2000961303711,
+      "kind": "body",
+      "text": "OCP data shows both anodic and cathodic inhibition and enhancing protection with enhancing concentrations of drug. PDP result reveals >85% inhibition efficacy, representing excellent decrease in the corrosion current. EIS data showed increase in Rct value that indicates adsorption and barrier layer formation. Bode plots show increased capacitive behavior and metal surface protection.",
+      "page_end": 60
+    },
+    {
+      "page": 61,
+      "y": 422.71563720703125,
+      "x": 119.41999816894531,
+      "w": 395.2100067138672,
+      "kind": "caption",
+      "text": "Figure 4.16: Effect of Drug Concentration on Inhibitor efficiency and corrosion parameters."
+    },
+    {
+      "page": 61,
+      "y": 450.77801513671875,
+      "x": 108.0199966430664,
+      "w": 215.33000946044922,
+      "kind": "heading",
+      "text": "4.4 Scanning Electron Microscopy (SEM)"
+    },
+    {
+      "page": 61,
+      "y": 479.4580078125,
+      "x": 108.0199966430664,
+      "w": 418.3559799194336,
+      "kind": "body",
+      "text": "The surface examination of mild steel coupons (MSC) after immersion in carbonated 1 M HCl in the absence and presence of expired captopril was examined using SEM technique. The graphs provide vision into the corrosion reduction behavior of inhibitor on the surface of steel.",
+      "page_end": 61
+    },
+    {
+      "page": 61,
+      "y": 753.8455810546875,
+      "x": 198.2899932861328,
+      "w": 237.37998962402344,
+      "kind": "caption",
+      "text": "Figure 4.17: SEM Image of mild steel without inhibitor"
+    },
+    {
+      "page": 62,
+      "y": 72.48799133300781,
+      "x": 108.0199966430664,
+      "w": 418.23592376708984,
+      "kind": "caption",
+      "text": "Figure 4.17 illustrates the SEM image of the MSC surface after immersed in carbonated"
+    },
+    {
+      "page": 62,
+      "y": 93.36799621582031,
+      "x": 108.0199966430664,
+      "w": 418.1839828491211,
+      "kind": "body",
+      "text": "1 M HCl solution for 6 hrs. The surface is severely roughened, showing deep voids, surface fractures, and uneven corrosion layers, demonstrating intense metal attack due to the low pH environment. This approves the destructive corrosive consequence of carbonated HCl on defenseless steel.",
+      "page_end": 62
+    },
+    {
+      "page": 62,
+      "y": 429.9156188964844,
+      "x": 150.25999450683594,
+      "w": 333.4099884033203,
+      "kind": "caption",
+      "text": "Figure 4.18: SEM Image of mild steel with inhibitor concentration of 1.38mM"
+    },
+    {
+      "page": 62,
+      "y": 457.13800048828125,
+      "x": 108.0199966430664,
+      "w": 418.3800277709961,
+      "kind": "body",
+      "text": "Figures 4.18 shows the SEM image of MSC surface immersed in 1.84 mM of inhibitor. In comparison to the blank, the MSC surface is significantly finer, smoother and uniform, with less pits and fewer obvious damage. The enhancement in surface stability is ascribed to the adsorption of inhibitor molecules on the surface of steel, creating a protective film that restricts the contact between the corrosive medium and the metal.",
+      "page_end": 62
+    },
+    {
+      "page": 63,
+      "y": 294.5356140136719,
+      "x": 150.25999450683594,
+      "w": 333.5299835205078,
+      "kind": "caption",
+      "text": "Figure 4.19: SEM Image of mild steel with inhibitor concentration of 3.22mM"
+    },
+    {
+      "page": 63,
+      "y": 320.6780090332031,
+      "x": 108.0199966430664,
+      "w": 418.16402435302734,
+      "kind": "body",
+      "text": "Among the two, SEM image of Cap (C) at 3.22 mM drug concentration, illustrates a little more even coverage, signifying slightly better corrosion reduction, constant with electrochemical techniques. The results reveal that inhibitor, expired captopril, work as an operative corrosion inhibitor by blocking functional anodic and cathodic sites on the SEM examination qualitatively confirms the detected reduction in the corrosion current density (Icorr) from the electrochemical tests, confirming the efficiency of expired captopril as a mixed (anodic and cathodic) type inhibitor.",
+      "page_end": 63
+    },
+    {
+      "page": 63,
+      "y": 504.2980041503906,
+      "x": 108.0199966430664,
+      "w": 232.9699935913086,
+      "kind": "heading",
+      "text": "4.5 Energy Dispersive X-ray (EDX) technique"
+    },
+    {
+      "page": 63,
+      "y": 532.9932861328125,
+      "x": 108.0199966430664,
+      "w": 417.8749008178711,
+      "kind": "body",
+      "text": "The EDX analysis was executed to find the constituent elements of mild steel in the absence and presence of inhibitor in carbonated 1 M HCl for 6 hr.",
+      "page_end": 63
+    },
+    {
+      "page": 64,
+      "y": 332.45562744140625,
+      "x": 198.41000366210938,
+      "w": 239.77999877929688,
+      "kind": "caption",
+      "text": "Figure 4.20: XRD Image of mild steel without inhibitor"
+    },
+    {
+      "page": 64,
+      "y": 359.6780090332031,
+      "x": 108.0199966430664,
+      "w": 418.3680648803711,
+      "kind": "body",
+      "text": "The EDX plot of the sample without inhibitor demonstrates high content of oxygen and reduced percentage of iron, demonstrating severe oxidation of metal surface and development of corrosion products. The low Fe to O ratio approves extensive metal degradation in the absence of inhibitor solution.",
+      "page_end": 64
+    },
+    {
+      "page": 64,
+      "y": 710.525634765625,
+      "x": 150.25999450683594,
+      "w": 333.4099884033203,
+      "kind": "caption",
+      "text": "Figure 4.21: XRD Image of mild steel with inhibitor concentration of 1.38mM"
+    },
+    {
+      "page": 65,
+      "y": 72.48799133300781,
+      "x": 108.0199966430664,
+      "w": 418.29598236083984,
+      "kind": "body",
+      "text": "In the presence of 1.38mM drug inhibitor, an obvious reduction in oxygen content and rise in iron amount. This shows destruction of oxide creation and enhanced surface protection due to accumulation of inhibitor particles.",
+      "page_end": 65
+    },
+    {
+      "page": 65,
+      "y": 404.59564208984375,
+      "x": 150.25999450683594,
+      "w": 333.4099884033203,
+      "kind": "caption",
+      "text": "Figure 4.22: XRD Image of mild steel with inhibitor concentration of 3.22mM"
+    },
+    {
+      "page": 65,
+      "y": 429.89801025390625,
+      "x": 108.0199966430664,
+      "w": 418.29598236083984,
+      "kind": "body",
+      "text": "At higher inhibitor concentration 3.22mM, the oxygen level further reduced while iron level reached its extreme, showing increased inhibition performance. The noteworthy upsurge in Fe to O ratio associated to the solution without inhibitor approves efficient corrosion defense. The decrease in oxygen content and increase in iron content in the inhibited solutions confirm that the expired captopril creates a protective film on the surface of steel, restraining anodic iron degradation. The EDX results are constant with electrochemical and SEM results, indicating the efficiency of inhibitor in the carbonated HCl solution.",
+      "page_end": 65
+    },
+    {
+      "page": 65,
+      "y": 611.4879760742188,
+      "x": 108.0199966430664,
+      "w": 138.75000762939453,
+      "kind": "heading",
+      "text": "4.6 Computational Studies"
+    },
+    {
+      "page": 65,
+      "y": 640.16796875,
+      "x": 108.0199966430664,
+      "w": 418.22396087646484,
+      "kind": "body",
+      "text": "DFT measurements were executed to better comprehend how an expired captopril hinders corrosion in the presence of carbonated hydrochloric acid medium. From these computations, it is evident that how the inhibitor molecule binds with the surface of metal at the molecular level. In investigating the features of the molecule, such as energies of the Lowest Unoccupied Molecular Orbital (LUMO) and Highest Occupied Molecular Orbital (HOMO), the energy difference (ΔE), the dipole moment, hardness (η), and softness (σ), electronegativity (χ), and the fraction of electron transfer (ΔN), the features of the inhibitor molecule can be projected and corrosion can be monitored.",
+      "page_end": 66
+    },
+    {
+      "page": 66,
+      "y": 113.88801574707031,
+      "x": 108.0199966430664,
+      "w": 418.4959945678711,
+      "kind": "body",
+      "text": "It is stimulating to study the expired captopril, because destruction might change to some extent its electronic structure, but it still behaves fine as a good inhibitor. DFT optimized structure and electronic properties",
+      "page_end": 66
+    },
+    {
+      "page": 66,
+      "y": 467.95562744140625,
+      "x": 114.9800033569336,
+      "w": 403.4996109008789,
+      "kind": "caption",
+      "text": "Figure 4.23: DFT optimized molecular geometry of an inhibitor (expired captopril), indicating"
+    },
+    {
+      "page": 66,
+      "y": 510.4179992675781,
+      "x": 108.0199966430664,
+      "w": 418.51998138427734,
+      "kind": "body",
+      "text": "After computational optimizing the geometry of molecule, the total energy of expired captopril was determined to be:",
+      "page_end": 66
+    },
+    {
+      "page": 66,
+      "y": 559.887939453125,
+      "x": 182.08999633789062,
+      "w": 270.2900085449219,
+      "kind": "equation",
+      "text": "ETOTAL = −1030.6 a.u. (−27826.2 eV)                  (4.13)"
+    },
+    {
+      "page": 66,
+      "y": 588.5679931640625,
+      "x": 108.0199966430664,
+      "w": 418.54402923583984,
+      "kind": "body",
+      "text": "This negative value expresses that the inhibitor molecule is constant and comfortable in optimized form. By observing the molecular structure, it can be seen that functional atoms such as N, O, and S are existing and ready to be bind with the surface of metal” for adsorption. The dipole moment was computed as:"
+    },
+    {
+      "page": 66,
+      "y": 660.447998046875,
+      "x": 239.08999633789062,
+      "w": 156.3800048828125,
+      "kind": "equation",
+      "text": "μ=4.7315 D                      (4.14)"
+    },
+    {
+      "page": 66,
+      "y": 689.1279907226562,
+      "x": 108.0199966430664,
+      "w": 418.51998138427734,
+      "kind": "body",
+      "text": "This comparatively high value shows that expired captopril is polar, which supports it in binding to the charged surface of metal through the electrostatic interactions. The polarity creates the inhibitor molecule innately bind to the mild steel, increasing its capability to create a protective film.",
+      "page_end": 66
+    },
+    {
+      "page": 67,
+      "y": 72.48799133300781,
+      "x": 108.0199966430664,
+      "w": 242.68999481201172,
+      "kind": "heading",
+      "text": "4.6.1 Frontier molecular orbital studies (FMO)"
+    },
+    {
+      "page": 67,
+      "y": 101.16798400878906,
+      "x": 108.0199966430664,
+      "w": 405.3199691772461,
+      "kind": "body",
+      "text": "The frontier molecular orbitals give vision to how expired captopril can loss or gain electrons. The LUMO and HOMO energies were",
+      "page_end": 67
+    },
+    {
+      "page": 67,
+      "y": 152.52796936035156,
+      "x": 222.2899932861328,
+      "w": 188.99000549316406,
+      "kind": "equation",
+      "text": "EHOMO=−6.61257 eV                  (4.15)"
+    },
+    {
+      "page": 67,
+      "y": 178.56800842285156,
+      "x": 222.88999938964844,
+      "w": 187.6699981689453,
+      "kind": "equation",
+      "text": "ELUMO=−0.59589 eV                  (4.16)"
+    },
+    {
+      "page": 67,
+      "y": 406.03564453125,
+      "x": 122.41999816894531,
+      "w": 388.7729949951172,
+      "kind": "caption",
+      "text": "Figure 4.24: FMO of inhibitor (expired captopril). HOMO displays electron losing regions,"
+    },
+    {
+      "page": 67,
+      "y": 448.4980163574219,
+      "x": 108.0199966430664,
+      "w": 418.41805267333984,
+      "kind": "body",
+      "text": "Through these values of Homo and Lumo, the ionization potential (I) and electron affinity (A) can be calculated:",
+      "page_end": 67
+    },
+    {
+      "page": 67,
+      "y": 499.8580017089844,
+      "x": 211.1300048828125,
+      "w": 212.32998657226562,
+      "kind": "equation",
+      "text": "A=−ELUMO 0.59589 eV                      (4.17)"
+    },
+    {
+      "page": 67,
+      "y": 530.5780029296875,
+      "x": 212.4499969482422,
+      "w": 209.6900177001953,
+      "kind": "equation",
+      "text": "I=− EHOMO 6.61257 eV                     (4.18)"
+    },
+    {
+      "page": 67,
+      "y": 559.2879638671875,
+      "x": 108.0199966430664,
+      "w": 418.5200424194336,
+      "kind": "body",
+      "text": "The elevated HOMO energy proposes that expired captopril can easily lose electrons from its active functional sites (N, O, S) to Fe atoms on the mild steel surface, creating a strong chemical adsorption bond. However, the LUMO energy, illustrates that the inhibitor molecule can also gain electrons back from the surface of metal, forming a steady acceptor-donor interaction. The change in energy between the energies of LUMO and HOMO",
+      "page_end": 67
+    },
+    {
+      "page": 67,
+      "y": 693.5679931640625,
+      "x": 189.64999389648438,
+      "w": 255.29000854492188,
+      "kind": "equation",
+      "text": "ΔE= ELUMO – EHOMO =6.01668eV                   (4.19)"
+    },
+    {
+      "page": 67,
+      "y": 724.18798828125,
+      "x": 108.0199966430664,
+      "w": 418.5200424194336,
+      "kind": "body",
+      "text": "is average, showing the inhibitor molecule is highly reactive sufficient to bind with the surface but constant enough not to destroy rapidly in solution.",
+      "page_end": 67
+    },
+    {
+      "page": 68,
+      "y": 72.48799133300781,
+      "x": 108.0199966430664,
+      "w": 170.67000579833984,
+      "kind": "heading",
+      "text": "4.6.2 Total reactivity parameters"
+    },
+    {
+      "page": 68,
+      "y": 101.16798400878906,
+      "x": 108.0199966430664,
+      "w": 418.4420394897461,
+      "kind": "body",
+      "text": "To understand further the reactivity, global descriptors calculated. The electronegativity χ=I+A/2=3.60423 is indicating that expired captopril has a good affinity to bind with electrons. Its hardness is η=I−A/2 = 3.00834 eV proposes it is partially stable, while its softness is σ=1/η = 0.3324 eV−1 shows the inhibitor molecule is elastic enough to bind efficiently with the surface of steel surface. The transferred electrons fraction (ΔN) from inhibitor to metal surface is ΔN=ϕ−χ/2η = −0.69808 (ϕ=4.82 eV) although ΔN is negative attributed to differences in electronegativity, the extent shows that there is significant charge restructuring during adsorption, emphasizing the strong interface between expired captopril and iron atoms.",
+      "page_end": 68
+    },
+    {
+      "page": 68,
+      "y": 307.4779968261719,
+      "x": 108.0199966430664,
+      "w": 176.67000579833984,
+      "kind": "heading",
+      "text": "4.6.3 Electrostatic Potential (ESP)"
+    },
+    {
+      "page": 68,
+      "y": 336.15802001953125,
+      "x": 108.0199966430664,
+      "w": 418.51998138427734,
+      "kind": "body",
+      "text": "The ESP delivers a graphic representation of an electron negative and electron positive areas in the inhibitor molecule. The electronegative (red zone) are intense around the nitrogen, sulfur, and oxygen atoms, revealing that these functional sites are the utmost facts for the adsorption onto the protonated surface of metal. The electropositive (blue zone) resemble to atoms of hydrogen and least active carbon atoms.",
+      "page_end": 68
+    },
+    {
+      "page": 68,
+      "y": 673.6655883789062,
+      "x": 125.54000091552734,
+      "w": 382.97000885009766,
+      "kind": "caption",
+      "text": "Figure 4.25: ESP map of expired captopril; red zone = electron negative sites, blue zone ="
+    },
+    {
+      "page": 69,
+      "y": 72.48799133300781,
+      "x": 108.0199966430664,
+      "w": 132.0300064086914,
+      "kind": "heading",
+      "text": "4.6.4 Adsorption process"
+    },
+    {
+      "page": 69,
+      "y": 101.16798400878906,
+      "x": 108.0199966430664,
+      "w": 418.4959945678711,
+      "kind": "body",
+      "text": "Based on these results, it is obvious that expired captopril inhibits corrosion through multiple complementary processes. The oxygen, sulphur and nitrogen atoms lose electrons to the surface of metal, creating a chemically adsorbed protective film. There may be some back transfer of electron from the mild steel surface to the inhibitor molecule, strengthening the adsorption. In low pH medium, the positively charged form of expired captopril binds electrostatically with the surface of mild steel, further reinforcing its protective impact. The mixture of average energy gap, elevated dipole moment, and advantageous softness confirm the creation of a compressed layer that reduces the rate of both the cathodic hydrogen generation and the anodic degradation 4.6.5. Association with Experimental Findings The DFT outcomes propose that inhibitor molecules inhibit the corrosion process through the electron donation from oxygen, sulphur and nitrogen atoms to the surface of metal, possible electron back transfer from the mild steel, and electrostatic interactions in low pH medium. The average energy gap, elevated dipole moment, and advantageous softness help in forming a compressed protective layer, reducing both cathodic hydrogen generation and anodic iron degradation. ESP graphs also confirm this by optical means showing the adsorption binding sites. These computational insights align with experimental outcomes. Electronic characteristics also illustrate the reducing in the corrosion current density (Icorr), increase in the charge transfer resistance (Rct), and the high corrosion inhibition efficacy, confirming that inhibitor expired captopril adheres strongly and competently defends the mild steel surface in the carbonated 1M hydrochloric acid solution.",
+      "page_end": 69
+    },
+    {
+      "page": 69,
+      "y": 611.3679809570312,
+      "x": 134.66000366210938,
+      "w": 364.8800048828125,
+      "kind": "caption",
+      "text": "Table 4.6: Overview of expired inhibitor quantum chemical parameters"
+    },
+    {
+      "page": 70,
+      "y": 72.7996597290039,
+      "x": 272.45001220703125,
+      "w": 94.24996948242188,
+      "kind": "chapter",
+      "text": "CHAPTER 5"
+    },
+    {
+      "page": 70,
+      "y": 108.31961822509766,
+      "x": 263.3299865722656,
+      "w": 112.489990234375,
+      "kind": "chapter_title",
+      "text": "CONCLUSION"
+    },
+    {
+      "page": 70,
+      "y": 147.7279815673828,
+      "x": 108.0199966430664,
+      "w": 418.11605072021484,
+      "kind": "body",
+      "text": "A study revealed that expired captopril effectively inhibited corrosion of mild steel in carbonated 1 M HCl. Electrochemical analyses, including PDP, OCP, and EIS, revealed that captopril acted as a mixed-type inhibitor by suppressing both anodic and cathodic corrosion reactions. The inhibition efficiency reached 85.01% at 1.38 mM, while 84.7% was obtained at 3.22 mM. The adsorption of captopril on the mild steel surface followed the Langmuir isotherm, indicating the formation of a protective adsorbed layer. The inhibition efficiency decreased with increasing temperature, suggesting a predominantly physical adsorption contribution. SEM–EDS and XRD analyses, supported by DFT calculations, confirmed the interaction of captopril with the steel surface and the formation of a protective film. Overall, expired captopril demonstrated effective corrosion-inhibition performance and provided a low-cost and environmentally sustainable approach for corrosion control and the beneficial reuse of pharmaceutical waste.",
+      "page_end": 70
+    }
+  ],
+  "references": [
+    "Abd El Maksoud, S., Fouda, A. E. A., & Badawy, H. (2024). Reducing corrosion of carbon steel in 1 M HCl using expired glibenclamide, a sulfonylurea-based inhibitor. Alfarama Journal of Basic & Applied Sciences, 5(4), 508-537. Abdel Hameed, R., Essa, A., Mohamed, D., Abdallah, M., Aljohani, M., Al-",
+    "Mhyawi, S., Soluman, M., & Arafa, E. I. (2022). Evaluation of expired augmentine drugs as corrosion inhibitor for carbon steel alloy in 1.0 n hcl acidic environment using analytical techniques. Egyptian Journal of Chemistry, 65(4), 735-745.",
+    "Abeng, F., Ita, B., Anadebe, V., Chukwuike, V., Etiowo, K., Nkom, P., Ekerenam, O., Iroha, N., & Ikot, I. (2023). Multidimensional insight into the corrosion mitigation of clonazepam drug molecule on mild steel in chloride environment: empirical and computer simulation explorations. Results in Engineering, 17, 100924.",
+    "Ahmed, M. A., Amin, S., & Mohamed, A. A. (2024). Current and emerging trends of inorganic, organic and eco-friendly corrosion inhibitors. RSC Advances, 14(43), 31877-31920.",
+    "Ahmed, Z. W., & Qasem, M. A. (2023). Protective effect of expired drug on corrosion of copper in acidic medium. Wasit Journal for Pure Sciences, 2(2), 215-230.",
+    "Al-abbasi, A., & Shana, I. E. (2021). Corrosion inhibition of mild steel in acidic media by expired carbimazole drug. Journal of Pure & Applied Sciences, 20(2), 176-180.",
+    "Al-Amiery, A. A., Mohamad, A. B., Kadhum, A. A. H., Shaker, L. M., Isahak, W. N. R. W., & Takriff, M. S. (2022). Experimental and theoretical study on the corrosion inhibition of mild steel by nonanedioic acid derivative in hydrochloric acid solution. Scientific Reports, 12(1), 4705.",
+    "Al-Amiery, A. A., Yousif, E., Isahak, W. N. R. W., & Al-Azzawi, W. K. (2023). A review of inorganic corrosion inhibitors: types, mechanisms, and applications. Tribology in Industry, 44(2), 313.",
+    "Alamiery, A., & Al-Azzawi, W. K. (2023). Investigation of 3-(1, 3-oxazol-5- yl) aniline as a highly efficient corrosion inhibitor for mild steel in 1 M HCl solution. International Journal of Low-Carbon Technologies, 18, 850-862.",
+    "Alamry, K. A., Khan, A., Aslam, J., Hussein, M. A., & Aslam, R. (2023). Corrosion inhibition of mild steel in hydrochloric acid solution by the expired ampicillin drug. Scientific Reports, 13(1), 6724.",
+    "Alharthi, N. H., El-Hashemy, M. A., Derafa, W. M., Althobaiti, I. O., & Altaleb, H. A. (2022). Corrosion inhibition of mild steel by highly stable polydentate schiff base derived from 1, 3-propanediamine in aqueous acidic solution. Journal of Saudi Chemical Society, 26(4), 101501.",
+    "Ali, I. H., Sharifi, R., Javidparvar, A. A., Nwanonenyi, S. C., Oguzie, E. E., & Manfo, T. A. (2025). Repurposing expired remdesivir as a sustainable anti-corrosion agent for plain steel in hcl medium: Insights from electrochemical and molecular dynamics studies. Journal of Industrial and Engineering Chemistry.",
+    "Ali, M. A., El-Hossiany, A. A., Ouf, A. M., Elgamil, M. E., & Fouda, A. (2025). Green corrosion inhibition of carbon steel by expired sulfaquinoxalineq drug in 1 M HCl medium: A comprehensive study. Egyptian Journal of Chemistry, 68(8), 147-160.",
+    "Asghar, J., Ahmed, N., Khan, D., Ullah, N., Elaissari, A., & Rehman, A. u. (2026). Cutting-edge nanoparticle system for enhanced captopril transdermal delivery. BioNanoScience, 16(1), 32.",
+    "Aslam, R., Zhao, J., Sun, X., Zhou, X., Wang, Q., Aslam, J., & Yan, Z. (2024). Bio-based ionic liquid as a corrosion inhibitor for mild steel in 5% HCl solution: Experimental and theoretical investigation. Sustainable Chemistry and Pharmacy, 39, 101614.",
+    "Baari, M. J., & Sabandar, C. W. (2021). A review on expired drug-based corrosion inhibitors: Chemical composition, structural effects, inhibition mechanism, current challenges, and future prospects. Indonesian Journal of Chemistry, 21(5), 1316-1336.",
+    "Bashir, S. H., Motawea, M. M., Younes, A. A., Satti, A. A., Daoub, R. M., & Atia, M. F. (2025). Utilizing expired duloxetine as an eco-friendly corrosion inhibitor for API 5 L X52 carbon steel in aqueous solutions: Experimental and computational analysis. Results in Chemistry, 102476.",
+    "Bejandi, M. S., Behroozi, M. H., Khalili, M. R., Sharifi, R., Javidparvar, A. A., & Oguzie, E. (2024). Pharmaceuticals for materials protection: Experimental and computational studies of expired closantel drug (C22H14Cl2I2N2O2) as a potent corrosion inhibitor. Journal of Industrial and Engineering Chemistry, 131, 662-675.",
+    "Ben-Yosef, E. (2018). Provenancing Egyptian metals: A methodological comment. Journal of Archaeological Science, 96, 208-215.",
+    "Berry, W. E. (1961). Stress-corrosion cracking: A nontechnical introduction to the problem (Vol. 144). Defense Metals Information Center, Battelle Memorial Institute.",
+    "Betti, N., Al-Amiery, A. A., Al-Azzawi, W. K., & Isahak, W. N. R. W. (2023). Corrosion inhibition properties of schiff base derivative against mild steel in HCl environment complemented with DFT investigations. Scientific Reports, 13(1), 8979.",
+    "Carmona-Hernandez, A., Barreda-Serrano, M. C., Saldarriaga-Noreña, H. A., López-Sesenes, R., González-Rodríguez, J. G., Mejía-Sánchez, E., Ramírez-Cano, J. A., Orozco-Cruz, R., & Galván-Martínez, R. (2024). Insight into the corrosion inhibition performance of Pistia stratiotes leaf extract as a novel eco-friendly corrosion inhibitor for mild steel in 1 M HCl solution. Molecules, 29(22), 5243.",
+    "Chakir, H., Aichouch, I., & Kachbou, Y. (2023). Corrosion inhibition of mild steel by benzimidazole-based organic compounds in a 1M HCl environment: a review. Journal of Applied Science and Environmental Studies, 6(1), 2061-2082.",
+    "Chauhan, D. S., Quraishi, M., Nik, W. W., & Srivastava, V. (2021). Triazines as a potential class of corrosion inhibitors: Present scenario, challenges and future perspectives. Journal of Molecular Liquids, 321, 114747.",
+    "Chen, H., Tan, C., & Lin, Z. (2019). Express detection of expired drugs based on near-infrared spectroscopy and chemometrics: A feasibility study. Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy, 220, 117153.",
+    "Chen, L., Lu, D., & Zhang, Y. (2022). Organic compounds as corrosion inhibitors for carbon steel in HCl solution: a comprehensive review. Materials, 15(6), 2023.",
+    "Chigondo, M., & Chigondo, F. (2016). Recent natural corrosion inhibitors for mild steel: an overview. Journal of Chemistry, 2016(1), 6208937.",
+    "Czaban, M. (2018). Aircraft corrosion–review of corrosion processes and its effects in selected cases. Fatigue of Aircraft Structures.",
+    "Dahiya, S., Saini, N., Dahiya, N., Lgaz, H., Salghi, R., Jodeh, S., & Lata, S. (2018). Corrosion inhibition activity of an expired antibacterial drug in acidic media amid elucidate DFT and MD simulations. Portugaliae Electrochimica Acta, 36(3), 213-230. Degli Esposti, E., Sturani, A., Di Martino, M., Falasca, P., Novi, M., Baio, G.,",
+    "Buda, S., & Volpe, M. (2002). Long-term persistence with antihypertensive drugs in new patients. Journal of Human Hypertension, 16(6), 439-444.",
+    "Deyab, M. (2007). Effect of cationic surfactant and inorganic anions on the electrochemical behavior of carbon steel in formation water. Corrosion Science, 49(5), 2315-2328.",
+    "El-Desoky, A. M., Ahmed, H. M., & Ali, A. E. (2015). Electrochemical and analytical study of the corrosion inhibitory behavior of expired pharmaceutical compounds for C-steel corrosion. International Journal of Electrochemical Science, 10(6), 5112-5129.",
+    "El-Khlifi, A., Zouhair, F. Z., Al-Hadeethi, M. R., Lgaz, H., Lee, H.-s., Salghi, R., Hammouti, B., & Erramli, H. (2024). Assessment of hydrazone derivatives for enhanced steel corrosion resistance in 15 wt.% HCl environments: A dual experimental and theoretical perspective. Molecules, 29(5), 985.",
+    "EL-MELIGI, A. A. (2024). Ancient Egyptian metal artifacts: lasting for thousands of years against corrosion. European Journal of Materials Science and Engineering, 9(1), 41-52.",
+    "Fatima, S., Sharma, R., Asghar, F., Kamal, A., Badshah, A., & Kraatz, H.-B. (2019). Study of new amphiphiles based on ferrocene containing thioureas as efficient corrosion inhibitors: Gravimetric, electrochemical, SEM and DFT studies. Journal of Industrial and Engineering Chemistry, 76, 374-387.",
+    "Fouda, A. A., Idress, A. A., Atia, M. F., & Yassen, M. E. (2021). Candesartan: a pharmaceutical product as effective corrosion inhibitor for aluminum in acidic solution. Zastita Materijala, 62(3), 204-212.",
+    "Fouda, A., Abdel-Wahed, H., Atia, M., & El-Hossiany, A. (2023). Novel porphyrin derivatives as corrosion inhibitors for stainless steel 304 in acidic environment: synthesis, electrochemical and quantum calculation studies. Scientific Reports, 13(1), 17593.",
+    "Frohlich, E. D., Cooper, R. A., & Lewis, E. J. (1984). Review of the overall experience of captopril in hypertension. Archives of Internal Medicine, 144(7), 1441-1444.",
+    "Fund, U. N. C. S., & Organization, W. H. (2024). Progress on household drinking water, sanitation and hygiene 2000-2022: special focus on gender. World Health Organization.",
+    "Geethamani, P., & Kasthuri, P. (2015). Adsorption and corrosion inhibition of mild steel in acidic media by expired pharmaceutical drug. Cogent Chemistry, 1(1), 1091558.",
+    "George, K. (2003). Electrochemical investigation of carbon dioxide corrosion of mild steel in the presence of acetic acid [Doctoral dissertation, Ohio University].",
+    "Groysman, A. (2009). Corrosion mechanism and corrosion factors. In Corrosion for Everybody (pp. 1-51). Springer.",
+    "Gupta, N. K., Gopal, C., Srivastava, V., & Quraishi, M. (2017). Application of expired drugs in corrosion inhibition of mild steel. International Journal of Pharmaceutical Chemistry and Analysis, 4(1), 8-12.",
+    "Hameed, R. S. A., Aljohani, M. M., Essa, A. B., Khaled, A., Nassar, A. M., Badr,  M.  M.,  Al-Mhyawi,  S.  R.,  &  Soliman,  M.  S.  (2021). Electrochemical techniques for evaluation of expired megavit drugs as corrosion inhibitor for steel in hydrochloric acid. International Journal of Electrochemical Science, 16(4), 210446.",
+    "Hameed, R. S. A., Obeidat, S., Qureshi, M., Al-Mhyawi, S., Aljuhani, E. H., & Abdallah, M. (2022). Silver nanoparticles–Expired medicinal drugs waste accumulated at hail city for the local manufacturing of green corrosion inhibitor system for steel in acidic environment. Journal of Materials Research and Technology, 21, 2743-2756.",
+    "Kadam, A., Patil, S., Patil, S., & Tumkur, A. (2016). Pharmaceutical waste management an overview. Indian Journal of Pharmacy Practice, 9(1).",
+    "Kaesche, H. (2012). Corrosion of metals: physicochemical principles and current problems. Springer Science & Business Media.",
+    "Kaur, J., Saxena, A., Katin, K. P., Berdimurodov, E., & Verma, D. K. (2025). Utilization of expired drug rosuvastatin as an efficient corrosion inhibitor for mild steel in 0.5 M H2SO4: a step toward the sustainability. The European Physical Journal Plus, 140(7), 618.",
+    "Kelly, R. G., Scully, J. R., Shoesmith, D., & Buchheit, R. G. (2002). Electrochemical techniques in corrosion science and engineering. CRC Press.",
+    "Koch, G. (2017). Cost of corrosion. Trends in Oil and Gas Corrosion Research and Technologies, 3-30.",
+    "Koch, G., Vamey, J., Thompson, N., Moghissi, O., Gould, M., & Payer, J. (2016). International measures of prevention, application, and economics of corrosion technologies study. NACE International.",
+    "Kotabagi, S. D., Rajappa, S., Minagalavar, R. L., Rathod, M. R., Suma, J., & Sajjan, A. M. (2025). Expired lircetam drug as a corrosion inhibitor for low-carbon steel in 1 M HCl: Experimental, theoretical, and quantum chemical insights. Results in Surfaces and Interfaces, 18, 100459.",
+    "Mahdi, B. S., Abbass, M. K., Mohsin, M. K., Al-Azzawi, W. K., Hanoon, M. M., Al-Kaabi, M. H. H., Shaker, L. M., Al-Amiery, A. A., Isahak, W. N. R. W., & Kadhum, A. A. H. (2022). Corrosion inhibition of mild steel in hydrochloric acid environment using terephthaldehyde based on schiff base: Gravimetric, thermodynamic, and computational studies. Molecules, 27(15), 4857.",
+    "Marte, F., Sankar, P., Patel, P., & Cassagnol, M. (2024). Captopril. In StatPearls. StatPearls Publishing.",
+    "McCafferty, E. (2010). Introduction to corrosion science. Springer Science & Business Media.",
+    "Melhi, S., Bedair, M. A., Alosaimi, E. H., Younes, A. A., El-Shwiniy, W. H., & Abuelela, A. M. (2022). Effective corrosion inhibition of mild steel in hydrochloric acid by newly synthesized schiff base nano Co (II) and Cr (III) complexes: spectral, thermal, electrochemical and DFT (FMO, NBO) studies. RSC Advances, 12(50), 32488-32507.",
+    "Mishra, A., Shoesmith, D., & Manning, P. (2017). Materials selection for use in concentrated hydrochloric acid. Corrosion, 73(1), 68-76.",
+    "Motawea, M. M., Younes, A. A., Ragab, I., Satti, A. A., Daoub, R. M., & Bashir, S. H. (2025). One potential method of recycling expired thiocolchicoside drug is to use an environmental corrosion inhibitor for carbon steel in HCl. Scientific Reports, 15(1), 27799.",
+    "Naisan, A., Raheef, K., Alsadi, W., & Amir, A. (2025). Corrosion inhibition performance of 5-(3-hydroxyphenyl)-3-carboxyisoxazole for mild steel in acidic media: Experimental and theoretical insights. Zastita Materijala.",
+    "Nasr, D. N., El-Hossiany, A., Khaled, M. A., Salem, A. M., & Fouda, A. (2024). Corrosion inhibition of expired dogmatil drug on carbon steel in HCl solution: experimental and theoretical approaches. Biointerface Research in Applied Chemistry, 14(142).",
+    "Njoku, C. N., Enendu, B. N., Okechukwu, S. J., Igboko, N., Anyikwa, S. O., Ikeuba, A. I., Onyeachu, I. B., Etim, I.-I. N., & Njoku, D. I. (2023). Review on anti-corrosion properties of expired antihypertensive drugs as benign corrosion inhibitors for metallic materials in various environments. Results in Engineering, 18, 101183.",
+    "Nunach, A. K., Rani, G., Kumar, H., & Singh, G. (2025). Exploring expired ciprofloxacin: A theoretical and experimental investigation of corrosion prevention for mild steel in acidic environments. Inorganic Chemistry Communications, 176, 114288.",
+    "Ovari, T.-R., Brânzanic, A. M., Katona, G., Szabo, G. S., & Muresan, L. M. (2025). New eco-friendly corrosion inhibitor for zinc based on expired detralex drug. Adsorption, electrochemical and computational studies. Materials Today Communications, 112739.",
+    "Prasad, A. R., Kunyankandy, A., & Joseph, A. (2020). Corrosion inhibition in oil and gas industry: Economic considerations. Corrosion Inhibitors in the Oil and Gas Industry, 135-150. Prošek, T., Keil, P., & Popova, K. (2025). Corrosion protection and sustainability: why are the two concepts inherently intertwined. Corrosion and Materials Degradation, 6(3), 38.",
+    "Quraishi, M., Singh, A., Singh, V. K., Yadav, D. K., & Singh, A. K. (2010). Green approach to corrosion inhibition of mild steel in hydrochloric acid and sulphuric acid solutions by the extract of Murraya koenigii leaves. Materials Chemistry and Physics, 122(1), 114-122.",
+    "Raisemche, L., Kaabi, I., Douadi, T., Al-Noaimi, M., Alrashed, A., Mubarak, M. S., Elboughdiri, N., Zouaoui, A., & Benguerba, Y. (2024). Corrosion inhibition of mild steel in acidic environments: mechanistic insights and protective effects of azo-cum inhibitor. Journal of Environmental Chemical Engineering, 12(2), 112354.",
+    "Raja, P. B., Ismail, M., Ghoreishiamiri, S., Mirza, J., Ismail, M. C., Kakooei, S., & Rahim, A. A. (2016). Reviews on corrosion inhibitors: a short view. Chemical Engineering Communications, 203(9), 1145-1156.",
+    "Raja, P. K., & Rajkumar, M. An investigation on corrosion parameters in SA 213 tube and SA387 tube plate in FWTPET with absence and presence of inhibitor. Renuka, P., Rao, S., Rao, P., & Prashanth, G. (2024). Corrosion mitigation of mild steel in 1 M HCl acid using an expired drug: an experimental approach. Inorganic Chemistry Communications, 160, 111871.",
+    "Renuka, P., Srilatha, R., Smitha Shree, S., Arathi, A., Prashanth, G., Lalithamba, H., & Bhagya, N. (2025). Revitalizing sumatriptan: transforming expired medication into a potent solution for corrosion control in acidic environments. Corrosion Engineering, Science and Technology, 60(5), 348-363.",
+    "Rizi, A., Sedik, A., Acidi, A., Rachedi, K. O., Ferkous, H., Berredjem, M., Delimi, A., Abdennouri, A., Alam, M., & Ernst, B. (2023). Sustainable and green corrosion inhibition of mild steel: insights from electrochemical and computational approaches. ACS Omega, 8(49), 47224-47238.",
+    "Roberge, P. R. (2000). Handbook of corrosion engineering (Vol. 1128). McGraw-Hill.",
+    "Sayed, A. G., Ashmawy, A. M., Elgammal, W. E., Hassan, S. M., & Deyab, M. (2023). Synthesis, description, and application of novel corrosion inhibitors for CS AISI1095 in 1.0 M HCl based on benzoquinoline derivatives. Scientific Reports, 13(1), 13761. Serdaroğlu, G., & Kaya, S. (2021). Organic and inorganic corrosion inhibitors: a comparison. Organic Corrosion Inhibitors: Synthesis,",
+    "Characterization, Mechanism, and Applications, 59-73. Sheit, H. M. K., Kani, S. M., Sathiq, M. A., Abuthahir, S. S., Subhapriya, P., Nivedhitha, K., Umarfarooq, M., Badruddin, I. A., Kamangar, S., & Shaik, A. S. (2024). Experimental studies on the effect of expired amiodarone drug (EAD) as a corrosion inhibitor on mild steel in 1 M HCl. Materials, 17(3), 751.",
+    "Shetty, P. (2025). An assessment of expired drugs’ potential as effective inhibitors to combat carbon steel and mild steel corrosion. Corrosion Reviews, 43(1), 1-22.",
+    "Shi, Y., Yang, B., & Liaw, P. (2017). Corrosion-resistant high-entropy alloys: a review. Metals, 7(2), 43.",
+    "Shoair, A. G. F., Motawea, M. M., Almalki, A. S., Shanab, M. M., El-Basiony, A., & Nasef, H. A. (2024). Expired terazosin as environmentally safe corrosion inhibitor for 1018 carbon steel in 1 M HCl solution: experimental and computational studies. International Journal of Electrochemical Science, 19(1), 100397.",
+    "Shwetha, K., Praveen, B., & Devendra, B. K. (2024). A review on corrosion inhibitors: types, mechanisms, electrochemical analysis, corrosion rate and efficiency of corrosion inhibitors on mild steel in an acidic environment. Results in Surfaces and Interfaces, 16, 100258.",
+    "Singh, A. K., Thakur, S., Pani, B., & Singh, M. (2024). Heterocyclic compounds as corrosion inhibitors for iron alloys in various industrial processes: A review. Journal of Industrial and Engineering Chemistry, 130, 141-177.",
+    "Subbiah, K., Lee, H.-S., Al-Hadeethi, M. R., Park, T., & Lgaz, H. (2023). Assessment of the inhibitive performance of a hydrazone derivative for steel rebar in a simulated concrete medium: Establishing the inhibition mechanism at an experimental and theoretical level. Chemical Engineering Journal, 458, 141347.",
+    "Talat, R., Asghar, M. A., Liaqat, F., Satti, M., Fatima, S., Haider, A., & Ali, S. (2023). Adsorption and anticorrosion studies of newly designed schiff bases for the protection of EN3B mild steel in 3.5% NaCl solution: A combined experimental and theoretical approach. Journal of Molecular Liquids, 388, 122776.",
+    "Talha, M. (2025). Biomacromolecules as green corrosion inhibitors: a review based on mild steel corrosion in acidic media. Corrosion Reviews, 43(4), 409-428.",
+    "Thakur, A., Kumar, A., Dagdag, O., Kim, H., Berisha, A., Sharma, D., & Om, H. (2024). Unraveling the corrosion inhibition behavior of prinivil drug on mild steel in 1M HCl corrosive solution: insights from density functional theory, molecular dynamics, and experimental approaches. Frontiers in Chemistry, 12, 1403118.",
+    "Valbon, A., Xavier Jr, N. F., Carlos, M. F., Bauerfeldt, G. F., Almeida-Neto, F. W., de Lima-Neto, P., Neves, M. A., Rodrigues-Santos, C. E., & Echevarria, A. (2023). The corrosion inhibition performance of eco- friendly bis-schiff bases on carbon steel in a hydrochloric solution. Surfaces, 6(4), 509-532.",
+    "Valuvunina, C. M., Kiyombo, G. M., & Konde, J. N. N. (2026). Household disposal of unused and expired medications: a cross-sectional study on awareness, attitude, and practice in Boma Health Zone, Democratic Republic of Congo, 2024. Journal of Toxicology, 2026, 4699974.",
+    "Varvara, S. (2025). Reusing an expired drug as a sustainable corrosion inhibitor for bronze in 3.5% NaCl and simulated acid rain solutions. Applied Sciences, 15(12), 6637.",
+    "Vaszilcsin, N., Kellenberger, A., Dan, M. L., Duca, D. A., & Ordodi, V. L. (2023). Efficiency of expired drugs used as corrosion inhibitors: a review. Materials, 16(16), 5555.",
+    "Verma, C., Chauhan, D. S., Aslam, R., Banerjee, P., Aslam, J., Quadri, T. W., Zehra, S., Verma, D. K., Quraishi, M. A., & Dubey, S. (2024). Principles and theories of green chemistry for corrosion science and engineering: design and application. Green Chemistry, 26(8), 4270- 4357.",
+    "Viklund, P., & Pettersson, R. (2011). HCl-induced high temperature corrosion of stainless steels in thermal cycling conditions and the effect of preoxidation. Oxidation of Metals, 76(1), 111-126.",
+    "Wang, X. F., He, Q. F., Wang, Y. W., Luo, F. L., Ye, Z. H., Li, C. W., Qiao, J. C., Wang, Q., & Gu, J. F. (2025). Light weight high entropy alloys: structure, properties, and applications. cMat, 2(3), e70014.",
+    "Yadla, S. V., Sridevi, V., Lakshmi, M., & Kumari, S. (2012). A review on corrosion of metals and protection. International Journal of Engineering Science & Advanced Technology, 2(3), 637-644.",
+    "Yousif, Q. A. (2021). Environmentally sustainable disposal of expired albendazole medication and its role in the protection of mild steel. IOP Conference Series: Earth and Environmental Science.",
+    "Zwart, I. P., Jansen, J., & Janssen, L. (2001). Reduction of metal ions in dilute solutions using a GBC-reactor Part II: Theoretical model for the hydrogen oxidation in a gas diffusion electrode at relatively low current densities. Journal of Applied Electrochemistry, 31(6), 629-639.",
+    "Zheng, X., Zhang, S., Li, H., & Wang, L. (2015). Recent advances in pharmaceutics as corrosion inhibitors. Corrosion Reviews, 33(3-4), 141-158."
+  ]
+}
